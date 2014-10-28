@@ -1,8 +1,9 @@
-At the moment, there are 2 possibilities how you can add an own annotator to the downloaded GERBIL system.
+At the moment, there are two possibilities to add a new wrapper for an annotator to GERBIL.
 
 ## 1. Find the correct category
 
-First, you need to find the correct category for your annotator
+First, you need to find the correct category for your annotator with respect to the paper of Cornolti et al.[1]:
+
 * C2W - The annotator adds a list of concepts to a given text (without their position inside the text)
 * Rc2W - The same as C2W but ranks the concepts regarding their importants for the text
 * Sa2W - The same as C2W but adds a score to every concept
@@ -10,7 +11,7 @@ First, you need to find the correct category for your annotator
 * A2W - The annotator gets a text, searches for named entities and links them to Wikipedia
 * Sa2W - The same as A2W but every named entity gets a score
 
-For the details you can take a look at http://dl.acm.org/citation.cfm?id=2488411 . 
+[1] http://dl.acm.org/citation.cfm?id=2488411 . 
 
 ## 2. Implementing an Adapter
 
@@ -18,14 +19,14 @@ At first you need to implement an adapter that will be used to communicate with 
 
 ### Solution A: a BAT-Framework adapter (deprecated)
 
-This is the "old" way to add an annotator. After that you have to write an adapter for your system implementing its category, eg. `Sa2WSystem`. But for this implementation you have to take a closer look at the BAT-Framework itself. Therefore, you can take a look at already existing adapters like the one for Spotlight or AGDISTIS.
+This is the "old" way to add an annotator. You have to write an adapter for your system implementing its category, e.g., 'Sa2WSystem'. But for this implementation you have to take a closer look at the BAT-Framework itself. Therefore, you can examine already existing adapters like the one for Spotlight or AGDISTIS.
 
-**Note** that using this solution forces you to perform step 3.
+**Note** Using this solution forces you to perform step 3.
 
 ### Solution B: a NIF based web service
 
-For this solution a simple NIF based web service is implemented with which the GERBIL system communicates while the web service acts as a wrapper of the annotator. The GERBIL project has a branch with the name `SpotWrapNifWS4Test` which can be used as an example of such a web service. Inside this example only the class `org.aksw.gerbil.ws4test.SpotlightResource` has to be adapted in the following way.
-
+For this solution a simple NIF based web service is implemented with which the GERBIL system communicates while the web service acts as a wrapper of the annotator. The GERBIL project has a branch with the name `SpotWrapNifWS4Test` which can be used as an example of such a web service. Inside this example only the class `org.aksw.gerbil.ws4test.SpotlightResource` has to be copied and adapted in the following way.
+```Java
         // ... this is only the parsing of an incoming document
         AnnotatedDocument document;
         try {
@@ -48,11 +49,11 @@ For this solution a simple NIF based web service is implemented with which the G
         document.setAnnotations(disambigAnnotations);
         String nifDocument = creator.getDocumentAsNIFString(document);
         return nifDocument;
-
+```
 After deploying the web service it can already communicate with GERBIL without performing the third step.
 
 ## 3. Adding the annotator permanently (optional)
 
-If you have chosen solution B at the former step, you won't need to perform this step since you already can add your annotator as a NIF based web service during the configuration of a GERBIL experiment. If you want to add it permanently or you have chosen solution A, you will have to create an `AnnotatorConfiguration`. For this step you can simply take a look at the already existing configurations of Spotlight or AGDISTIS.
+If you have chosen solution B at the former step, you won't need to perform this step since you already can add your annotator as a NIF-based web service during the configuration of a GERBIL experiment. If you want to add it permanently or you have chosen solution A, you will have to create an `AnnotatorConfiguration`. For this step you can simply take a look at the already existing configurations of Spotlight or AGDISTIS.
 
-After that you will have to add your annotator to the classes `org.aksw.gerbil.utils.AnnotatorName2ExperimentTypeMapping` and `org.aksw.gerbil.utils.Name2AnnotatorMapping`. We know that this solution is not really good and in the comming weeks we will replace it by a Spring-based solution.
+Afterwards, you will have to add your annotator to the classes `org.aksw.gerbil.utils.AnnotatorName2ExperimentTypeMapping` and `org.aksw.gerbil.utils.Name2AnnotatorMapping`. We know that this solution is not really good and in the future weeks we will replace it by a novel solution.
