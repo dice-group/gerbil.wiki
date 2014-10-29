@@ -2,12 +2,12 @@ At the moment, there are two possibilities to add a new dataset to GERBIL.
 
 ## 1. Find the correct category
 
-First, you need to find the correct category for your dataset with respect to the paper of Cornolti et al.[1]:
+First, you need to find the correct category for your dataset with respect to the paper of Cornolti et al. [1]:
 
 * If your dataset has named entities annotated (position and URI), your dataset can be used for A2W
 * If your dataset has only tags added to the documents containing entities mentioned inside the text, your dataset can be used for C2W
 
-[1] http://dl.acm.org/citation.cfm?id=2488411 .
+[1] http://dl.acm.org/citation.cfm?id=2488411 
 
 ## 2. Implementing an Adapter
 
@@ -17,7 +17,7 @@ At first you need to implement an adapter that will be used to load your dataset
 
 You have to write an adapter for your dataset implementing its category, i.e., `A2WDataset` or `C2WDataset`. But for this implementation you have to take a closer look at the BAT-Framework itself. Therefore, you can examine already existing adapters like `it.acubelab.batframework.datasetPlugins.IITBDataset`.
 
-Afterwards, you will have to create an `DatasetConfiguration`. For this step you can simply take a look at the already existing configurations of IITB or others. After that, you will have to add your dataset configuration to the classes `org.aksw.gerbil.utils.DatasetName2ExperimentTypeMapping` and `org.aksw.gerbil.utils.Name2DatasetMapping`. We know that this solution is not really good and in the future weeks we will replace it by a novel solution.
+Afterwards, you will have to create an `DatasetConfiguration`. For this step, you can simply take a look at the already existing configurations of IITB or others. After that, you will have to add your dataset configuration to the classes `org.aksw.gerbil.utils.DatasetName2ExperimentTypeMapping` and `org.aksw.gerbil.utils.Name2DatasetMapping`. We know that this solution is not really good and in the future weeks we will replace it by a novel solution.
 
 ### Solution B: a NIF dataset
 
