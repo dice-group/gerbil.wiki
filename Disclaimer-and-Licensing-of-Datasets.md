@@ -1,16 +1,18 @@
-Discussion base:
+In order to maintain the highest possible degree of reproducibility of experiments, we define our understanding of open APIs and open datasets in the following. The goal of GERBIL is to establish a fair test benchmark for entity annotation systems. 
 
-Do not store or log our datasets.
+###API
 
-Openly available API:
+1) Everyone can implement a wrapper for his annotation service or implement the NIF input and output format in his webservice to use GERBIL.
+2) Public annotators in GERBIL have to have
+   i) an accessible API without key,
+   ii) an accessible API with a key. Thereby, the way to get the key has to be documented and the key itself is free for academic use.
+   iii) The software or algorithms underlying the software for publicly available annotators in GERBIL has to be       a) published in a peer-reviewed way,
+       b) the source code may or may not be available on shared platforms such as Github.
+       c) If the source code is not available, a binary of the approach has to be available.
 
-* accessible via API key
-* accessible without key
-* open access only for academics
-
-Open software:
-
-* src code available on shared platforms such as github or so
-* the binary is available, but not the code
-* the API is available, but not the src and the binary
+###Dataset
+1) Everyone can implement a wrapper for a dataset or hand-over his NIF-based dataset to GERBIL via URI, file upload or Dathub upload.
+2) Public datasets in GERBIL have to have
+   i) no licence or
+   i) a licence allowing redistribution (since GERBIL sends the datasets to the annotators) for scientific use.
 
