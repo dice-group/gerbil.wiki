@@ -1,1 +1,5 @@
-List of datasets and their licences
+| Dataset       | License       | Origin|Publication|
+| :------------ |:------------- | :-----|:--------- |
+|               |               |       |           |
+|               |               |       |           |
+|               |               |       |           |
