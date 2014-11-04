@@ -1,3 +1,5 @@
+Maybe we should also include the GERBIL version here.
+
 | Dataset           | Task      |Type      | License  |Language     | Origin         |Publication|
 | :---------------- | :-------: |----------|:------------- | :--:| :------------------|:--------- |
 | KORE 50 (NIF)     | A2W,SA2W  |news      |  none     |en      |http://www.yovisto.com/labs/ner-benchmarks/|           |
