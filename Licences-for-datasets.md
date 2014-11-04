@@ -2,8 +2,8 @@ Maybe we should also include the GERBIL version here.
 
 | Dataset           | Task      |Type      | License  |Language     | Origin         |Publication|
 | :---------------- | :-------: |----------|:------------- | :--:| :------------------|:--------- |
-| KORE 50 (NIF)     | A2W,SA2W  |news      |  none     |en      |http://www.yovisto.com/labs/ner-benchmarks/|           |
-| DBpedia Spotlight | A2W,SA2W  |????      |  none        |en  |http://www.yovisto.com/labs/ner-benchmarks/|           |
+| KORE 50 (NIF)     | A2W,SA2W  |news      |  CC BY 4.0     |en      |http://www.yovisto.com/labs/ner-benchmarks/|           |
+| DBpedia Spotlight | A2W,SA2W  |news      |  CC BY 4.0     |en  |http://www.yovisto.com/labs/ner-benchmarks/|           |
 |                   |           ||              |en  |                                           |           |
 | CoNLL2003         | A  |news      | NIST license   |en|                                           |           | 
 | Microposts2013    | A  |microposts| none         |en  |http://oak.dcs.shef.ac.uk/msm2013/ie_challenge/msm2013-concept_extraction-data.zip ||
