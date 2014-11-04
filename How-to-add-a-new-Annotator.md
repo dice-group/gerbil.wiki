@@ -56,4 +56,4 @@ After deploying the web service it can already communicate with GERBIL without p
 
 If you have chosen solution B at the former step, you won't need to perform this step since you already can add your annotator as a NIF-based web service during the configuration of a GERBIL experiment. If you want to add it permanently or you have chosen solution A, you will have to create an `AnnotatorConfiguration`. For this step you can simply take a look at the already existing configurations of Spotlight or AGDISTIS.
 
-Afterwards, you will have to add your annotator configuration to the `getInstance()` method of the classes `org.aksw.gerbil.utils.AnnotatorMapping`. We know that this solution is not really good and in the future weeks we will replace it by a novel solution.
+Afterwards, you will have to add your annotator configuration to the `getInstance()` method of the class `org.aksw.gerbil.utils.AnnotatorMapping`. We know that this solution is not really good and in the future weeks we will replace it by a novel solution.
