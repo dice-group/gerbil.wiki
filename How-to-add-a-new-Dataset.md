@@ -17,7 +17,7 @@ At first you need to implement an adapter that will be used to load your dataset
 
 You have to write an adapter for your dataset implementing its category, i.e., `A2WDataset` or `C2WDataset`. But for this implementation you have to take a closer look at the BAT-Framework itself. Therefore, you can examine already existing adapters like `it.acubelab.batframework.datasetPlugins.IITBDataset`.
 
-Afterwards, you will have to create an `DatasetConfiguration`. For this step, you can simply take a look at the already existing configurations of IITB or others. After that, you will have to add your dataset configuration to the classes `org.aksw.gerbil.utils.DatasetName2ExperimentTypeMapping` and `org.aksw.gerbil.utils.Name2DatasetMapping`. We know that this solution is not really good and in the future weeks we will replace it by a novel solution.
+Afterwards, you will have to create an `DatasetConfiguration`. For this step, you can simply take a look at the already existing configurations of IITB or others. After that, you will have to add your dataset configuration to the `getInstance()` method of the class `org.aksw.gerbil.utils.DatasetMapping`. We know that this solution is not really good and in the future weeks we will replace it by a novel solution.
 
 ### Solution B: a NIF dataset
 
