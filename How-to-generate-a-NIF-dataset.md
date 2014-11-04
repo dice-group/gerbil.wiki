@@ -1,0 +1,1 @@
+@der-bruemmer @cirola2000 please describe here for each experiment type group how to generate a NIF document by example. 
