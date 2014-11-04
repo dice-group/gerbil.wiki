@@ -16,3 +16,6 @@ In order to maintain the highest possible degree of reproducibility of experimen
 2. Public datasets in GERBIL have to have
    * i) no licence or
    * ii) a licence allowing redistribution (since GERBIL sends the datasets to the annotators) for scientific use.
+
+###Own Annotators
+If a user provides his or her own annotator in whatever format to GERBIL, he or she will not log the datasets or the results. Otherwise, licences conflicts could errupt.
