@@ -38,7 +38,14 @@ Notice that the string "This is Germany." was annotated. The process to annotate
 The following step by step describes how to start a localhost web service.
 
 * Clone NIF project from our GitHub webpage: `git clone https://github.com/NLP2RDF/software.git` 
-* 
+* Open the java-maven folder and compile the project: `mvn install`
+* Open the software/java-maven/implementation/spotlight folder
+* Start jetty server: `mvn jetty:run`
+
+At this stage you are able to access NIF web service locally using the port 9995. The same example above can be accessed locally by following address:
+
+`curl "http://localhost:9995/spotlight?f=text&i=This+is+Germany.&t=direct&confidence=0.2&prefix=http://myprefix.org/"`
+
  you downloaded the NIF project from GitHub webpage, you can start a local web service using jetty web server. In addiction 
 
 
