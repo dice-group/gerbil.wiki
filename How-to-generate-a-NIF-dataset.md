@@ -6,29 +6,40 @@ NLP Interchange Format (NIF) is an ontology that describes strings. There are so
 
 [NLP2RDF webpage:](http://site.nlp2rdf.org/)
 
-Gerbil Datasets must be annotated using NIF and there are different ways to annotate strings using NIF. It's possible either create a NIF dataset using online web services or downloading the project from GitHub and running as a project using CLI. This wiki will describe both ways: using web service and CLI.
+Gerbil Datasets must be annotated using NIF and there are different ways to annotate strings using NIF. It's possible either create a NIF dataset using online web services or downloading the project from GitHub and running as a maven project using CLI. This wiki will describe both ways: using web service and CLI.
 
 #### 1. Creating a small dataset using NIF REST web service
 
-The easiest way to create a NIF dataset is using one of the implemented NIF REST web service. However, using our online web services is feasible only to create small datasets. To annotate large documents or texts we highly recommend deploy a local web service or use CLI interface (there is a detailed example in the GitHub page). Finally, you can check which web services are available accessing NIF Dashboard and choose one of them to annotate your text/string.  In this example the DBpedio SpotLight wrapper will be used. 
+The easiest way to create a NIF dataset is using one of the implemented NIF REST web service. However, using our online web services is feasible only to create small datasets. To annotate large documents or texts we highly recommend deploy a local web service or use CLI interface (there is a detailed example in the GitHub page). Finally, you can check which web services are available accessing NIF Dashboard and choose one of them to annotate your text/string.  In this example the DBpedia SpotLight wrapper will be used. 
 
-#### 1.1 Annotating text using NIF and SpotLight
-The simplest way to understand and start using NIF is accessing the following address:
+#### 1.1 Annotating text using NIF web service
+##### Using our online web service
+The simplest way to understand and start using NIF is accessing in your browser (or using `curl`) the following address:
 
 http://spotlight.nlp2rdf.aksw.org/spotlight?f=text&i=This+is+Germany.&t=direct&confidence=0.2&prefix=http://myprefix.org/
 
 
 It's important to understand each of the parameters in order to produce a correct output:
 
-`f=text` : Means that the FORMAT is type text.
+* `f=text` : Means that the FORMAT is type text.
 
-`i=This+is+Germany` : It's the input text that NIF will annotate. The input text/document is referred by NIF as a Context, in this case the Context is the sentence "This is Germany".
+* `i=This+is+Germany` : It's the input text that NIF will annotate. The input text/document is referred by NIF as a Context, in this case the Context is the sentence "This is Germany".
 
-`t=direct` : Means that the input is a text string and not a file or URL.
+* `t=direct` : Means that the input is a text string and not a file or URL.
 
-`confidence=0.2` : is the confidence level used to query Spotlight and ranges from 0 to 1.
+* `confidence=0.2` : is the confidence level used to query Spotlight and ranges from 0 to 1.
 
-`prefix=http://myprefix.org/` : the prefix which the NIF implementation must use to create and parse URIs.
+* `prefix=http://myprefix.org/` : the prefix which the NIF implementation must use to create and parse URIs.
+
+Notice that the string "This is Germany." was annotated. The process to annotate large text files or documents are the same, nevertheless you must use NIF web service in your localhost. 
+
+##### Deploying your own NIF web service
+
+The following step by step describes how to start a localhost web service.
+
+* Clone NIF project from our GitHub webpage: `git clone https://github.com/NLP2RDF/software.git` 
+* 
+ you downloaded the NIF project from GitHub webpage, you can start a local web service using jetty web server. In addiction 
 
 
-For more details of NIF paramenters, please access the Public API Specification (http://persistence.uni-leipzig.org/nlp2rdf/specification/api.html).
+For more details of NIF parameters, please access the Public API Specification (http://persistence.uni-leipzig.org/nlp2rdf/specification/api.html).
