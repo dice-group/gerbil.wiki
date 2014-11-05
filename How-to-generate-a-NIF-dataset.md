@@ -12,8 +12,7 @@ Gerbil uses datasets which are annotated with NIF. There are different ways to a
 
 The easiest way to create a NIF dataset is using one of the implemented NIF REST web service. However, using our online web services is feasible only to create small datasets. To annotate large documents or texts we highly recommend deploy a local web service or use CLI interface (there is a detailed example in the GitHub page). Finally, you can check which web services are available accessing NIF Dashboard and choose one of them to annotate your text/string.  In this example the DBpedia SpotLight wrapper will be used. 
 
-#### 1. Annotating text using NIF web service
-##### 1.1 Using our online web service
+##### 1.1 Using our online web service (for small datasets)
 The simplest way to understand and start using NIF is accessing in your browser (or using `curl`) the following address:
 
 http://spotlight.nlp2rdf.aksw.org/spotlight?f=text&i=This+is+Germany.&t=direct&confidence=0.2&prefix=http://myprefix.org/
@@ -33,7 +32,7 @@ It's important to understand each of the parameters in order to produce a correc
 
 Notice that the string "This is Germany." was annotated. The process to annotate large text files or documents are the same, nevertheless you must use NIF web service in your localhost. 
 
-##### 1.2 Deploying your own NIF web service
+##### 1.2 Deploying your own NIF web service (for large datasets)
 
 The following step by step describes how to start a localhost web service.
 
@@ -55,7 +54,7 @@ To use the CLI software you must clone NIF project. The process is described in 
 After opening the spotlight folder, you should run the wrapper using the command:
 `mvn exec:java -e  -Dexec.mainClass="org.nlp2rdf.implementation.spotlight.SpotlightCLI" -D exec.args="-f text -i 'This is Germany.'"`
 
-Most part of cases you have to annotate a text or document which is is a file. Thus, you can change the parameter `t-file` and `i=pathToFile`. Notice that this parameter works only in the CLI mode. In the same way, you can redirect the output to a file using `outfile=pathToFile`.
+Most part of cases you have to annotate a text or document which is is a file. Thus, you can change the parameter `-t=file` and `i=pathToFile`. Notice that this parameter works only in the CLI mode. In the same way, you can redirect the output to a file using `outfile=pathToFile`.
 
 #### Further information
 For more details of NIF parameters, please access the Public API Specification (http://persistence.uni-leipzig.org/nlp2rdf/specification/api.html). 
