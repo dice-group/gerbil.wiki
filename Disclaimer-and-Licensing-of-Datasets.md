@@ -13,9 +13,10 @@ In order to maintain the highest possible degree of reproducibility of experimen
 
 ###Dataset
 1. Everyone can implement a wrapper for a dataset or hand-over his NIF-based dataset to GERBIL via URI, file upload or Dathub upload.
-2. Public datasets in GERBIL have to have
+2. Datasets in GERBIL have to have
    * i) no licence or
    * ii) a licence allowing redistribution (since GERBIL sends the datasets to the annotators) for scientific use.
+   * iii) in case of a licence which prevents redistribution, a pointer to the dataset and a short description  on how to obtain the dataset will be provided.
 
 ###Own Annotators
 If a user provides his or her own annotator in whatever format to GERBIL, he or she will not log the datasets or the results. Otherwise, licences conflicts could errupt.
