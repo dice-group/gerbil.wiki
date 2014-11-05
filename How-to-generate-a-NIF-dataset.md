@@ -12,8 +12,8 @@ Gerbil Datasets must be annotated using NIF and there are different ways to anno
 
 The easiest way to create a NIF dataset is using one of the implemented NIF REST web service. However, using our online web services is feasible only to create small datasets. To annotate large documents or texts we highly recommend deploy a local web service or use CLI interface (there is a detailed example in the GitHub page). Finally, you can check which web services are available accessing NIF Dashboard and choose one of them to annotate your text/string.  In this example the DBpedia SpotLight wrapper will be used. 
 
-#### 1.1 Annotating text using NIF web service
-##### Using our online web service
+#### 1. Annotating text using NIF web service
+##### 1.1 Using our online web service
 The simplest way to understand and start using NIF is accessing in your browser (or using `curl`) the following address:
 
 http://spotlight.nlp2rdf.aksw.org/spotlight?f=text&i=This+is+Germany.&t=direct&confidence=0.2&prefix=http://myprefix.org/
@@ -33,7 +33,7 @@ It's important to understand each of the parameters in order to produce a correc
 
 Notice that the string "This is Germany." was annotated. The process to annotate large text files or documents are the same, nevertheless you must use NIF web service in your localhost. 
 
-##### Deploying your own NIF web service
+##### 1.2 Deploying your own NIF web service
 
 The following step by step describes how to start a localhost web service.
 
@@ -42,11 +42,17 @@ The following step by step describes how to start a localhost web service.
 * Open the software/java-maven/implementation/spotlight folder
 * Start jetty server: `mvn jetty:run`
 
-At this stage you are able to access NIF web service locally using the port 9995. The same example above can be accessed locally by following address:
+At this stage you are able to access NIF web service locally using port 9995. The same example above can be accessed locally by following address:
 
 `curl "http://localhost:9995/spotlight?f=text&i=This+is+Germany.&t=direct&confidence=0.2&prefix=http://myprefix.org/"`
 
- you downloaded the NIF project from GitHub webpage, you can start a local web service using jetty web server. In addiction 
+To save the annotated string to a file you can redirect the output using `>`.
+
+#### 2. Annotating text using NIF CLI
+
+To use the CLI software you must clone NIF project. The process is described in the 1.2 section. 
+
+After open the spotlight folder, you can run the wrapper using the command:
 
 
 For more details of NIF parameters, please access the Public API Specification (http://persistence.uni-leipzig.org/nlp2rdf/specification/api.html).
