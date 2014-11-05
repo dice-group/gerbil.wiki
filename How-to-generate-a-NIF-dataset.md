@@ -6,7 +6,7 @@ NLP Interchange Format (NIF) is an ontology that describes strings. There are so
 
 * [NLP2RDF webpage](http://site.nlp2rdf.org/)
 
-Gerbil Datasets must be annotated using NIF and there are different ways to annotate strings using NIF. It's possible either create a NIF dataset using online web services or downloading the project from GitHub and running as a maven project using CLI. This wiki will describe both ways: using web service and CLI.
+Gerbil uses datasets which are annotated with NIF. There are different ways to annotate text/documents using NIF, and you may choose one depending of the document size. It's possible either create a NIF dataset using online web services or downloading the project from GitHub and running as a maven project using CLI. This wiki will describe both ways: using web service and CLI.
 
 #### 1. Creating a small dataset using NIF REST web service
 
