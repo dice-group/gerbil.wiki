@@ -2,9 +2,8 @@ Maybe we should also include the GERBIL version here.
 
 | Dataset           | Task      |Type      | License  |Language     | Origin         |Publication|
 | :---------------- | :-------: |----------|:------------- | :--:| :------------------|:--------- |
-| KORE 50 (NIF)     | A2W,SA2W  |news      |  CC BY 4.0     |en      |http://www.yovisto.com/labs/ner-benchmarks/|           |
+| KORE 50 (NIF)     | A2W,SA2W  |news      |  CC BY 4.0     |en      |http://www.yovisto.com/labs/ner-benchmarks/|J. Hoffart, S. Seufert, D. B. Nguyen, M. Theobald, and G. Weikum, \KORE & Keyphrase Overlap Relatedness for Entity Disambiguation," presented at the Proceedings of the 21set ACM International Conference on Information and Knowledge Management, CIKM 2012, Hawaii, USA, 2012.|
 | DBpedia Spotlight | A2W,SA2W  |news      |  CC BY 4.0     |en  |http://www.yovisto.com/labs/ner-benchmarks/|           |
-|                   |           ||              |en  |                                           |           |
 | CoNLL2003         | A  |news      | NIST license   |en|                                           |           | 
 | Microposts2013    | A  |microposts| none         |en  |http://oak.dcs.shef.ac.uk/msm2013/ie_challenge/msm2013-concept_extraction-data.zip ||
 | Microposts2014    | D2W       |microposts|Twitter license  |en |http://www.scc.lancs.ac.uk/microposts2014/challenge/dataset/microposts2014-neel_challenge_gs.zip||
@@ -13,3 +12,11 @@ Maybe we should also include the GERBIL version here.
 | UMBC dataset      | A         |Type      | License      |en  | Origin         |Publication|
 | Derczynski dataset| D2W       |Type      | License      |en  | Origin         |Publication|
 | WSDM2012          | D2W       |Type      | License      |en  | Origin         |Publication|
+|ACE2004| Experiment?         |Type      | License      |en  | https://www.ldc.upenn.edu/sites/www.ldc.upenn.edu/les/lrec2004-ace-program.pdf         |Publication| 
+|AIDA/CoNLL|Experiment?       |Type      | CoNLL Licence       |en  | https//www.mpi-inf.mpg.de/departments/databases-and-information-systems/research/yago-naga/aida/downloads/         |Publication| 
+|AQUAINT|Experiment?      |Type      | LDC User Agreement for Non-Members      |en  | Gra, D. 2002. The AQUAINT corpus of English news text. Technical report, Linguistic Data Consortium, Philadelphia, PA, USA. https//catalog.ldc.upenn.edu/LDC2002T31         |Publication| 
+|IITB  | D2W       |Type      | License      |en  | Origin         |Publication|
+|MSNBC | D2W       |Type      | License      |en  | Origin         |Publication|
+|Meij | D2W       |Type      | License      |en  | Origin         |Publication|
+|N3-Reuters128 | Experiment       |Type      | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License      |en  | Origin         |Publication| 
+|N3-RSS500 | Experiment       |Type      | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License      |en  | Origin         |Publication|
