@@ -8,7 +8,7 @@ Maybe we should also include the GERBIL version here.
 | CoNLL2003         | A  |news      | NIST license   |en|                                           |           | 
 | Microposts2013    | A  |microposts| none         |en  |http://oak.dcs.shef.ac.uk/msm2013/ie_challenge/msm2013-concept_extraction-data.zip ||
 | Microposts2014    | D2W       |microposts|Twitter license  |en |http://www.scc.lancs.ac.uk/microposts2014/challenge/dataset/microposts2014-neel_challenge_gs.zip||
-| WEKEX'11          | D2W,T2W   |news      |CC license (which one?)  |en |http://nerd.eurecom.fr/ui/evaluation/wekex2011-goldenset.tar.gz http://ner.vse.cz/datasets/evaluation/contact/ http://ner.vse.cz/datasets/evaluation/benchmark-datasets/News-dataset-v1.zip| |
+| WEKEX'11          | D2W,T2W   |news      |CC BY-SA 3.0 |en |http://nerd.eurecom.fr/ui/evaluation/wekex2011-goldenset.tar.gz http://ner.vse.cz/datasets/evaluation/contact/ http://ner.vse.cz/datasets/evaluation/benchmark-datasets/News-dataset-v1.zip| |
 | Ritter dataset    | A         |Type      | License      |en  | Origin         |Publication|
 | UMBC dataset      | A         |Type      | License      |en  | Origin         |Publication|
 | Derczynski dataset| D2W       |Type      | License      |en  | Origin         |Publication|
