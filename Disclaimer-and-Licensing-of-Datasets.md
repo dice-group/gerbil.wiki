@@ -5,7 +5,7 @@ In order to maintain the highest possible degree of reproducibility of experimen
 1. Everyone can implement a wrapper for his annotation service or implement the NIF input and output format in his webservice to use GERBIL.
 2. Public annotators in GERBIL have to have
    * i) an accessible API without key,
-   * ii) an accessible API with a key. Thereby, the way to get the key has to be documented and the key itself is free for academic use.
+   * ii) an accessible API with a key. Thereby, the way to get the key has to be documented and the key itself is free for academic use (see [How to get API keys](https://github.com/AKSW/gerbil/wiki/How-to-get-API-keys)).
    * iii) The software or algorithms underlying the software for publicly available annotators in GERBIL has to be              
       * a) published in a peer-reviewed way,
       * b) the source code may or may not be available on shared platforms such as Github.
