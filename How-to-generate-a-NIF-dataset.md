@@ -1,1 +1,34 @@
-@der-bruemmer @cirola2000 please describe here for each experiment type group how to generate a NIF document by example. 
+NLP Interchange Format (NIF) is an ontology that describes strings. There are some interesting resources where you can find complete wikis and documentation:
+
+[NIF Dashboard](http://dashboard.nlp2rdf.aksw.org/)
+
+[NIF GitHub webpage](https://github.com/NLP2RDF)
+
+[NLP2RDF webpage:](http://site.nlp2rdf.org/)
+
+Gerbil Datasets must be annotated using NIF and there are different ways to annotate strings using NIF. It's possible either create a NIF dataset using online web services or downloading the project from GitHub and running as a project using CLI. This wiki will describe both ways: using web service and CLI.
+
+1. Creating a small dataset using NIF REST web service
+
+The easiest way to create a NIF dataset is using one of the implemented NIF REST web service. However, using our online web services is feasible only to create small datasets. To annotate large documents or texts we highly recommend deploy a local web service or use CLI interface (there is a detailed example in the GitHub page). Finally, you can check which web services are available accessing NIF Dashboard and choose one of them to annotate your text/string.  In this example the DBpedio SpotLight wrapper will be used. 
+
+1.2 Annotating text using NIF and SpotLight
+The simplest way to start using NIF is accessing the following address:
+
+http://spotlight.nlp2rdf.aksw.org/spotlight?f=text&i=This+is+Germany.&t=direct&confidence=0.2&prefix=http://myprefix.org/
+
+
+It's important to understand the parameters on order to produce a correct output:
+
+f=text : Means that the FORMAT is type text.
+
+i=This+is+Germany : It's the input text that NIF will annotate. The input text/document is referred by NIF as a Context, in this case the Context is the sentence "This is Germany".
+
+t=direct : Means that the input is a text string and not a file or URL.
+
+confidence=0.2 : is the confidence level used to query Spotlight and ranges from 0 to 1.
+
+prefix=http://myprefix.org/ : the prefix which the NIF implementation must use to create and parse URIs.
+
+
+For more details of NIF paramenters, please access the Public API Specification (http://persistence.uni-leipzig.org/nlp2rdf/specification/api.html).
