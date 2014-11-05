@@ -1,5 +1,3 @@
-# How to setup GERBIL
-
 This page describes the needed steps to setup a local GERBIL system. Note that you don't have to do this if you want to test an annotator or a dataset since this can be done using our online system.
 
 ## Downloading and running the system
