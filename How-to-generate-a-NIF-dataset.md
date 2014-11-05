@@ -52,7 +52,10 @@ To save the annotated string to a file you can redirect the output using `>`.
 
 To use the CLI software you must clone NIF project. The process is described in the 1.2 section. 
 
-After open the spotlight folder, you can run the wrapper using the command:
+After opening the spotlight folder, you should run the wrapper using the command:
+`mvn exec:java -e  -Dexec.mainClass="org.nlp2rdf.implementation.spotlight.SpotlightCLI" -D exec.args="-f text -i 'This is Germany.'"`
 
+Most part of cases you have to annotate a text or document which is is a file. Thus, you can change the parameter `t-file` and `i=pathToFile`. Notice that this parameter works only in the CLI mode. In the same way, you can redirect the output to a file using `outfile=pathToFile`.
 
-For more details of NIF parameters, please access the Public API Specification (http://persistence.uni-leipzig.org/nlp2rdf/specification/api.html).
+#### Further information
+For more details of NIF parameters, please access the Public API Specification (http://persistence.uni-leipzig.org/nlp2rdf/specification/api.html). 
