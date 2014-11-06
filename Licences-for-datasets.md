@@ -7,10 +7,10 @@ Maybe we should also include the GERBIL version here.
 | CoNLL2003         | A  |news      | NIST license   |en|                                           |           | 
 | Microposts2013    | A  |microposts| none         |en  |http://oak.dcs.shef.ac.uk/msm2013/ie_challenge/msm2013-concept_extraction-data.zip ||
 | Microposts2014    | D2W       |microposts|Twitter license  |en |http://www.scc.lancs.ac.uk/microposts2014/challenge/dataset/microposts2014-neel_challenge_gs.zip||
-| WEKEX'11          | D2W,T2W   |news      |CC BY-SA 3.0 |en |http://nerd.eurecom.fr/ui/evaluation/wekex2011-goldenset.tar.gz http://ner.vse.cz/datasets/evaluation/contact/ http://ner.vse.cz/datasets/evaluation/benchmark-datasets/News-dataset-v1.zip| |Rizzo G., Troncy R. (2011), NERD: Evaluating Named Entity Recognition Tools in the Web of Data. In (ISWC'11) Workshop on Web Scale Knowledge Extraction (WEKEX'11), Bonn, Germany
+| WEKEX'11          | D2W,T2W   |news      |CC BY-SA 3.0 |en |http://nerd.eurecom.fr/ui/evaluation/wekex2011-goldenset.tar.gz http://ner.vse.cz/datasets/evaluation/contact/ http://ner.vse.cz/datasets/evaluation/benchmark-datasets/News-dataset-v1.zip| Rizzo G., Troncy R. (2011), NERD: Evaluating Named Entity Recognition Tools in the Web of Data. In (ISWC'11) Workshop on Web Scale Knowledge Extraction (WEKEX'11), Bonn, Germany|
 | Ritter dataset    | A         |Type      | License      |en  | Origin         |Publication|
 | UMBC dataset      | A         |Type      | License      |en  | Origin         |Publication|
-| Derczynski dataset| D2W       |Type      | License      |en  | Origin         |Publication|
+| Derczynski dataset| D2W       |Type      | License      |en  | Origin         | Derczynski L., Maynard D., Rizzo G., van Erp M., Gorrell G., Troncy R., Petrak J., Bontcheva K. (2014) Analysis of Named Entity Recognition and Linking for Tweets. In: Information Processing and Management |
 | WSDM2012          | D2W       |Type      | License      |en  | Origin         |Publication|
 |ACE2004| Experiment?         |Type      | License      |en  | https://www.ldc.upenn.edu/sites/www.ldc.upenn.edu/les/lrec2004-ace-program.pdf         |Publication| 
 |AIDA/CoNLL|Experiment?       |Type      | CoNLL Licence       |en  | https//www.mpi-inf.mpg.de/departments/databases-and-information-systems/research/yago-naga/aida/downloads/         |Publication| 
