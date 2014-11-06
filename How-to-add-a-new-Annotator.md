@@ -42,22 +42,23 @@ The GERBIL project has a branch with the name `SpotWrapNifWS4Test` which can be 
             LOGGER.error("Exception while reading request.", e);
             return "";
         }
-        // If your system is only for entity linking, the document object should already contain
-        // a list of markings
+        // If your system is only for entity linking, the document object should
+        // already contain a list of markings
         List<Marking> markings = document.getMarkings();
         String text = document.getText();
 
-        // Now we have the text and a list of markings (this could be empty or contain Span
-        // objects which would mark the named entities inside the text) and could call you system
-        // for performing the entity linking task...
+        // Now we have the text and a list of markings (this could be empty or
+        // contain Span objects which would mark the named entities inside the
+        // text) and could call you system for performing the entity linking task...
 
-        // ... as result a list of NamedEntity or ScoredNamedEntity objects should be created for
-        // the A2W or Sa2W tasks respectively. For C2W, Rc2W or Sc2W you should create a list of
-        // Annotations or ScoredAnnotations
+        // ... as result a list of NamedEntity or ScoredNamedEntity objects should
+        // be created for the A2W or Sa2W tasks respectively. For C2W, Rc2W or Sc2W
+        // you should create a list of Annotations or ScoredAnnotations
         List<Marking> entities = new ArrayList<Marking>(markings.size());
         entities.add(new NamedEntity( ... ));
 
-        // ... this new list is added to the document and the document is send back to GERBIL
+        // ... this new list is added to the document and the document is send back
+        // to GERBIL
         document.setMarkings(entities);
         String nifDocument = creator.getDocumentAsNIFString(document);
         return nifDocument;
