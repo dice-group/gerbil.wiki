@@ -25,32 +25,44 @@ This is the "old" way to add an annotator. You have to write an adapter for your
 
 ### Solution B: a NIF based web service
 
-For this solution a simple NIF based web service is implemented with which the GERBIL system communicates while the web service acts as a wrapper of the annotator. The GERBIL project has a branch with the name `SpotWrapNifWS4Test` which can be used as an example of such a web service. Inside this example only the class `org.aksw.gerbil.ws4test.SpotlightResource` has to be copied and adapted in the following way.
+For this solution a simple NIF based web service is implemented with which the GERBIL system communicates while the web service acts as a wrapper of the annotator. 
+
+First, you have to get the `gerbil.nif.transfer` library that can be downloaded from http://139.18.2.164/mroeder/gerbil/gerbil.nif.transfer-0.0.1.zip . If you are using maven and extracted the zip file, you can install it locally using
+```Shell
+mvn install:install-file -Dfile=target/gerbil.nif.transfer-0.0.1.jar -Dpackaging=jar -Djavadoc=target/gerbil.nif.transfer-0.0.1-javadoc.jar -Dsources=target/gerbil.nif.transfer-0.0.1-sources.jar -DpomFile=pom.xml
+```
+
+The GERBIL project has a branch with the name `SpotWrapNifWS4Test` which can be used as an example of such a NIF based web service. Inside this example only the class `org.aksw.gerbil.ws4test.SpotlightResource` has to be copied and adapted in the following way.
 ```Java
         // ... this is only the parsing of an incoming document
-        AnnotatedDocument document;
+        Document document;
         try {
             document = parser.getDocumentFromNIFReader(inputReader);
         } catch (Exception e) {
             LOGGER.error("Exception while reading request.", e);
             return "";
         }
-        // If your system is only for entity linking, the document object should already contain a list of annotations
-        List<Annotation> annotations = document.getAnnotations();
+        // If your system is only for entity linking, the document object should already contain
+        // a list of markings
+        List<Marking> markings = document.getMarkings();
         String text = document.getText();
 
-        // Now we have the text and a list of annotations and could call you system for performing the entity linking task...
+        // Now we have the text and a list of markings (this could be empty or contain Span
+        // objects which would mark the named entities inside the text) and could call you system
+        // for performing the entity linking task...
 
-        // ... as result a list of DisambiguatedAnnotation-objects should be created
-        List<Annotation> disambigAnnotations = new ArrayList<Annotation>(annotations.size());
-        disambigAnnotations.add(new DisambiguatedAnnotation( ... ));
+        // ... as result a list of NamedEntity or ScoredNamedEntity objects should be created for
+        // the A2W or Sa2W tasks respectively. For C2W, Rc2W or Sc2W you should create a list of
+        // Annotations or ScoredAnnotations
+        List<Marking> entities = new ArrayList<Marking>(markings.size());
+        entities.add(new NamedEntity( ... ));
 
         // ... this new list is added to the document and the document is send back to GERBIL
-        document.setAnnotations(disambigAnnotations);
+        document.setMarkings(entities);
         String nifDocument = creator.getDocumentAsNIFString(document);
         return nifDocument;
 ```
-After deploying the web service it can already communicate with GERBIL without performing the third step.
+After deploying the web service, it is already able to communicate with GERBIL without performing the third step. You simply have to insert its URL at the configuration screen of an experiment.
 
 ## 3. Adding the annotator permanently (optional)
 
