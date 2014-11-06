@@ -32,7 +32,7 @@ First, you have to get the `gerbil.nif.transfer` library that can be downloaded 
 mvn install:install-file -Dfile=target/gerbil.nif.transfer-0.0.1.jar -Dpackaging=jar -Djavadoc=target/gerbil.nif.transfer-0.0.1-javadoc.jar -Dsources=target/gerbil.nif.transfer-0.0.1-sources.jar -DpomFile=pom.xml
 ```
 
-The GERBIL project has a branch with the name `SpotWrapNifWS4Test` which can be used as an example of such a NIF based web service. Inside this example only the class `org.aksw.gerbil.ws4test.SpotlightResource` has to be copied and adapted in the following way.
+The GERBIL project has a branch with the name `SpotWrapNifWS4Test` which can be used as an example of such a NIF based web service. From this example you can copy the class `org.aksw.gerbil.ws4test.SpotlightResource` ( https://github.com/AKSW/gerbil/blob/SpotWrapNifWS4Test/src/main/java/org/aksw/gerbil/ws4test/SpotlightResource.java ) adapted in the following way.
 ```Java
         // ... this is only the parsing of an incoming document
         Document document;
