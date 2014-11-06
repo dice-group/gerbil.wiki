@@ -2,9 +2,9 @@ How to get API keys for
 ### NERD
 [NERD](http://nerd.eurecom.fr) is a framework for entity recognition (NER) and entity linking (NEL) built on top of a set of existing annotation systems. NERD offers a Web user interface of an API. To get access to the API you have to create your own key:
 1. Go to http://nerd.eurecom.fr;
-1. # Log in using your favorite OpenID providers;
-1. In the top right corner of the window, click on the arrow and select ```user``` and ```profile``` and fill up the form;
-1. Submit to request your api_key.
+2.. # Log in using your favorite OpenID providers;
+3. In the top right corner of the window, click on the arrow and select ```user``` and ```profile``` and fill up the form;
+4. Submit to request your api_key.
 
 ### Babelfy
 ### TagMe
