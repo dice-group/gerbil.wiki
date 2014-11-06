@@ -23,6 +23,8 @@ This is the "old" way to add an annotator. You have to write an adapter for your
 
 **Note** Using this solution forces you to perform step 3.
 
+**Note** In the next version, adding a new GERBIL adapter will be much more easy. Stay tuned!
+
 ### Solution B: a NIF based web service
 
 For this solution a simple NIF based web service is implemented with which the GERBIL system communicates while the web service acts as a wrapper of the annotator. 
