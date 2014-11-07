@@ -19,3 +19,5 @@ Maybe we should also include the GERBIL version here.
 |MSNBC | D2W       |Type      | License      |en  | Origin         |Publication|
 |N3-Reuters128 | Experiment       |Type      | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License      |en  | Origin         |Publication| 
 |N3-RSS500 | Experiment       |Type      | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License      |en  | Origin         |Publication|
+
+http://acube.di.unipi.it/tagme-dataset/
