@@ -1,60 +1,48 @@
-NLP Interchange Format (NIF) is an ontology that describes strings. There are some interesting resources where you can find complete wikis and documentation:
+Gerbil uses datasets which are annotated with NIF. NLP Interchange Format (NIF) is an ontology that describes strings. There are some interesting resources where you can find complete wikis and documentation:
 
 * [NIF Dashboard](http://dashboard.nlp2rdf.aksw.org/)
 
 * [NIF GitHub webpage](https://github.com/NLP2RDF)
 
-* [NLP2RDF webpage](http://site.nlp2rdf.org/)
+Texts and corpora can be converted into NIF following this guide:
 
-Gerbil uses datasets which are annotated with NIF. There are different ways to annotate text/documents using NIF, and you may choose one depending of the document size. It's possible either create a NIF dataset using online web services or downloading the project from GitHub and running as a maven project using CLI. This wiki will describe both ways: using web service and CLI.
+Let's start with a 2 sentence example document:
 
-#### 1. Creating a small dataset using NIF REST web service
-
-The easiest way to create a NIF dataset is using one of the implemented NIF REST web service. However, using our online web services is feasible only to create small datasets. To annotate large documents or texts we highly recommend deploy a local web service or use CLI interface (there is a detailed example in the GitHub page). Finally, you can check which web services are available accessing NIF Dashboard and choose one of them to annotate your text/string.  In this example the DBpedia SpotLight wrapper will be used. 
-
-##### 1.1 Using our online web service (for small datasets)
-The simplest way to understand and start using NIF is accessing in your browser (or using `curl`) the following address:
-
-http://spotlight.nlp2rdf.aksw.org/spotlight?f=text&i=This+is+Germany.&t=direct&confidence=0.2&prefix=http://myprefix.org/
+> The jury said it did find that many of Georgia's registration and election laws "are outmoded or inadequate and often ambiguous".
+> It recommended that Fulton legislators act "to have these laws studied and revised to the end of modernizing and improving them".
 
 
-It's important to understand each of the parameters in order to produce a correct output:
+NIF is a way to address arbitrary strings with URIs. Strings to be described are typically identified via offsets starting with **0** (before the first character), counting the gaps between characters. Every **document** is expressed as **nif:Context** resource. So we can address our document like this:
 
-* `f=text` : Means that the FORMAT is type text.
+    <http://example.org/document#char=0,260>
+        a nif:String , **nif:Context** , nif:RFC5147String ;
+        nif:isString """The jury said it did find that many of Georgia's registration and election laws "are outmoded or inadequate and often ambiguous". It recommended that Fulton legislators act "to have these laws studied and revised to the end of modernizing and improving them"."""^^xsd:string ;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger ;
+        nif:endIndex "260"^^xsd:nonNegativeInteger .
 
-* `i=This+is+Germany` : It's the input text that NIF will annotate. The input text/document is referred by NIF as a Context, in this case the Context is the sentence "This is Germany".
+The document's text is contained in the mandatory nif:isString property. nif:beginIndex and nif:endIndex are further needed to denote the String offsets.
 
-* `t=direct` : Means that the input is a text string and not a file or URL.
+Substrings, like the **first sentence**, can now be annotated by their string offsets in reference to the nif:Context string.
 
-* `confidence=0.2` : is the confidence level used to query Spotlight and ranges from 0 to 1.
+    <http://example.org/document#char=0,129>
+        a nif:String , **nif:Sentence** , nif:RFC5147String ;
+        **nif:anchorOf** """The jury said it did find that many of Georgia's registration and election laws "are outmoded or inadequate and often ambiguous"."""^^xsd:string ;
+        nif:beginIndex "0"^^xsd:nonNegativeInteger ;
+        nif:endIndex "129"^^xsd:nonNegativeInteger ;
+        **nif:referenceContext** <http://example.org/document#char=0,260> .
 
-* `prefix=http://myprefix.org/` : the prefix which the NIF implementation must use to create and parse URIs.
+The sentence's string is contained in the mandatory nif:anchorOf property. The nif:referenceContext property links the document resource. This resource shows the smallest possible NIF annotation of a string, as it contains only mandatory properties. Smaller strings, like the word **Georgia** in the sentence, can be annotated the same way. Further properties can be added for annotation:
 
-Notice that the string "This is Germany." was annotated. The process to annotate large text files or documents are the same, nevertheless you must use NIF web service in your localhost. 
+    <http://example.org/document#char=39,46>
+        a nif:String , **nif:Word** , nif:RFC5147String ;
+        nif:anchorOf """**Georgia**"""^^xsd:string ;
+        nif:beginIndex "4"^^xsd:nonNegativeInteger ;
+        nif:endIndex "8"^^xsd:nonNegativeInteger ;
+        nif:referenceContext <http://example.org/document#char=0,260> ;
+        **nif:sentence** <http://example.org/document#char=0,129> ;
+        **itsrdf:taIdentRef** <http://dbpedia.org/page/Georgia_(U.S._state)> ;
+        **itsrdf:taClassRef** <http://nerd.eurecom.fr/ontology#Location> .
 
-##### 1.2 Deploying your own NIF web service (for large datasets)
+A new property links the string to its sentence. We also find **itsrdf:taIdentRef**, used to link it to an external entity resource, like a DBpedia resource. **itsrdf:taClassRef** serves to link it to a Named Entity Type.
 
-The following step by step describes how to start a localhost web service.
-
-* Clone NIF project from our GitHub webpage: `git clone https://github.com/NLP2RDF/software.git` 
-* Open the java-maven folder and compile the project: `mvn install`
-* Open the software/java-maven/implementation/spotlight folder
-* Start jetty server: `mvn jetty:run`
-
-At this stage you are able to access NIF web service locally using port 9995. The same example above can be accessed locally by following address:
-
-`curl "http://localhost:9995/spotlight?f=text&i=This+is+Germany.&t=direct&confidence=0.2&prefix=http://myprefix.org/"`
-
-To save the annotated string to a file you can redirect the output using `>`.
-
-#### 2. Annotating text using NIF CLI
-
-To use the CLI software you must clone NIF project. The process is described in the 1.2 section. 
-
-After opening the spotlight folder, you should run the wrapper using the command:
-`mvn exec:java -e  -Dexec.mainClass="org.nlp2rdf.implementation.spotlight.SpotlightCLI" -D exec.args="-f text -i 'This is Germany.'"`
-
-Most part of cases you have to annotate a text or document which is is a file. Thus, you can change the parameter `-t=file` and `i=pathToFile`. Notice that this parameter works only in the CLI mode. In the same way, you can redirect the output to a file using `outfile=pathToFile`.
-
-#### Further information
-For more details of NIF parameters, please access the Public API Specification (http://persistence.uni-leipzig.org/nlp2rdf/specification/api.html). 
+A complete overview of the NIF ontology can be found [here](http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core/nif-core.html). Our example corpus is the brown corpus which can be found at [http://brown.nlp2rdf.org](http://brown.nlp2rdf.org)
