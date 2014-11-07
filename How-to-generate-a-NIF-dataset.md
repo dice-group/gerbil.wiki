@@ -15,12 +15,12 @@ Let's start with a 2 sentence example document:
 
 NIF is a way to address arbitrary strings with URIs. Strings to be described are typically identified via offsets starting with **0** (before the first character), counting the gaps between characters. Every **document** is expressed as **nif:Context** resource. So we can address our document like this:
 
-    <http://example.org/document#char=0,260>
-        a nif:String , **nif:Context** , nif:RFC5147String ;
+<pre><http://example.org/document#char=0,260>
+        a nif:String , <b>nif:Context</b> , nif:RFC5147String ;
         nif:isString """The jury said it did find that many of Georgia's registration and election laws "are outmoded or inadequate and often ambiguous". It recommended that Fulton legislators act "to have these laws studied and revised to the end of modernizing and improving them"."""^^xsd:string ;
         nif:beginIndex "0"^^xsd:nonNegativeInteger ;
         nif:endIndex "260"^^xsd:nonNegativeInteger .
-
+</pre>
 The document's text is contained in the mandatory nif:isString property. nif:beginIndex and nif:endIndex are further needed to denote the String offsets.
 
 Substrings, like the **first sentence**, can now be annotated by their string offsets in reference to the nif:Context string.
