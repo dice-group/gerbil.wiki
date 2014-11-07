@@ -16,7 +16,7 @@ Let's start with a 2 sentence example document:
 NIF is a way to address arbitrary strings with URIs. Strings to be described are typically identified via offsets starting with **0** (before the first character), counting the gaps between characters. Every **document** is expressed as **nif:Context** resource. So we can address our document like this:
 
 <pre>
-    <http://example.org/document#char=0,260>
+    :http://example.org/document#char=0,260
         a nif:String , <b>nif:Context</b> , nif:RFC5147String ;
         nif:isString """The jury said it did find that many of Georgia's registration and election laws "are outmoded or inadequate and often ambiguous". It recommended that Fulton legislators act "to have these laws studied and revised to the end of modernizing and improving them"."""^^xsd:string ;
         nif:beginIndex "0"^^xsd:nonNegativeInteger ;
@@ -27,7 +27,7 @@ The document's text is contained in the mandatory nif:isString property. nif:beg
 Substrings, like the **first sentence**, can now be annotated by their string offsets in reference to the nif:Context string.
 
 <pre>
-    <http://example.org/document#char=0,129>
+    :http://example.org/document#char=0,129
         a nif:String , <b>nif:Sentence</b> , nif:RFC5147String ;
         <b>nif:anchorOf</b> """The jury said it did find that many of Georgia's registration and election laws "are outmoded or inadequate and often ambiguous"."""^^xsd:string ;
         nif:beginIndex "0"^^xsd:nonNegativeInteger ;
@@ -38,7 +38,7 @@ Substrings, like the **first sentence**, can now be annotated by their string of
 The sentence's string is contained in the mandatory nif:anchorOf property. The nif:referenceContext property links the document resource. This resource shows the smallest possible NIF annotation of a string, as it contains only mandatory properties. Smaller strings, like the word **Georgia** in the sentence, can be annotated the same way. Further properties can be added for annotation:
 
 <pre>
-    <http://example.org/document#char=39,46>
+    :http://example.org/document#char=39,46
         a nif:String , <b>nif:Word</b> , nif:RFC5147String ;
         nif:anchorOf """<b>Georgia</b>"""^^xsd:string ;
         nif:beginIndex "4"^^xsd:nonNegativeInteger ;
