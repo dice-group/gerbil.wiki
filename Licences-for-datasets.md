@@ -1,8 +1,14 @@
 Maybe we should also include the GERBIL version here.
 
+###  KORE 50 (NIF)  
+| Task      |Type      | License  |Language     | Origin         |
+| :-------: |----------|:------------- | :--:| :------------------|
+| A2W,SA2W  |news      |  CC BY 4.0     |en      |http://www.yovisto.com/labs/ner-benchmarks/|
+
+* J. Hoffart, S. Seufert, D. B. Nguyen, M. Theobald, and G. Weikum, \KORE & Keyphrase Overlap Relatedness for Entity Disambiguation," presented at the Proceedings of the 21set ACM International Conference on Information and Knowledge Management, CIKM 2012, Hawaii, USA, 2012.
+
 | Dataset           | Task      |Type      | License  |Language     | Origin         |Publication|
 | :---------------- | :-------: |----------|:------------- | :--:| :------------------|:--------- |
-| KORE 50 (NIF)     | A2W,SA2W  |news      |  CC BY 4.0     |en      |http://www.yovisto.com/labs/ner-benchmarks/|J. Hoffart, S. Seufert, D. B. Nguyen, M. Theobald, and G. Weikum, \KORE & Keyphrase Overlap Relatedness for Entity Disambiguation," presented at the Proceedings of the 21set ACM International Conference on Information and Knowledge Management, CIKM 2012, Hawaii, USA, 2012.|
 | DBpedia Spotlight | A2W,SA2W  |news      |  CC BY 4.0     |en  |http://www.yovisto.com/labs/ner-benchmarks/|           |
 | CoNLL2003         | A  |news      | NIST license   |en|                                           |           | 
 | Microposts2013    | A  |microposts| none         |en  |http://oak.dcs.shef.ac.uk/msm2013/ie_challenge/msm2013-concept_extraction-data.zip ||
