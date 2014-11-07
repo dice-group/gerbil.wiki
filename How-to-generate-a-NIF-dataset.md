@@ -32,7 +32,7 @@ Substrings, like the **first sentence**, can now be annotated by their string of
         <b>nif:anchorOf</b> """The jury said it did find that many of Georgia's registration and election laws "are outmoded or inadequate and often ambiguous"."""^^xsd:string ;
         nif:beginIndex "0"^^xsd:nonNegativeInteger ;
         nif:endIndex "129"^^xsd:nonNegativeInteger ;
-        <b>nif:referenceContext</b> <http://example.org/document#char=0,260> .
+        <b>nif:referenceContext</b> \<http://example.org/document#char=0,260\> .
 </pre>
 
 The sentence's string is contained in the mandatory nif:anchorOf property. The nif:referenceContext property links the document resource. This resource shows the smallest possible NIF annotation of a string, as it contains only mandatory properties. Smaller strings, like the word **Georgia** in the sentence, can be annotated the same way. Further properties can be added for annotation:
