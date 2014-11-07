@@ -9,6 +9,7 @@ Texts and corpora can be converted into NIF following this guide:
 Let's start with a 2 sentence example document:
 
 > The jury said it did find that many of Georgia's registration and election laws "are outmoded or inadequate and often ambiguous".
+
 > It recommended that Fulton legislators act "to have these laws studied and revised to the end of modernizing and improving them".
 
 
