@@ -4,6 +4,9 @@ This page describes the needed steps to setup a local GERBIL system. Note that y
 
 ### Prerequesites
 
+* Java 1.7 or newer
+* maven 2
+
 ### Download the program
 
 The easiest way to get GERBIL is to download it from GitHub.
@@ -21,11 +24,10 @@ Please extract the data and configure the system.
 
 If you have used the `start.sh` script, the system should already be configured. Otherwise you should open `src/main/resources/gerbil.properties` and set `org.aksw.gerbil.DataPath` to the folder containing the data of the extracted `gerbil.zip` file.
 
-* run start.sh on linux, extract the zip file and create an empty gerbil_keys.properties file on windows
-* the system should be build, started and accessible at 
-
 ## Restrictions
 
-### Annotators
+Due to licensing restrictions, we are not allowed to upload the following datasets:
+* AIDA/CoNLL
+* Microposts 2014
 
-### Datasets
+Regarding the annotators, it is possible that a key or registration is needed to use them without limitations. Please take a look at this wiki page: https://github.com/AKSW/gerbil/wiki/How-to-get-API-keys
