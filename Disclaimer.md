@@ -5,23 +5,20 @@ To the best of our knowledge, we do not go against any license specification (da
 
 ###Included APIs
 Why is your API not in GERBIL? Well, we have some restrictions pertaining to the APIs wee evaluate. Everyone can implement a wrapper for his annotation service or implement the NIF input and output format in his webservice to use GERBIL. Public annotators in GERBIL have to have:
-   * i) An accessible API without key, **OR**
-   * ii) An accessible API with a key. Thereby, the way to get the key has to be documented and the key itself must free for academic use (see [How to get API keys](https://github.com/AKSW/gerbil/wiki/How-to-get-API-keys)).
-   * iii) The software or algorithms underlying the software for publicly available annotators in GERBIL has to be              
-      * a) Published in a peer-reviewed way,
-      * b) The source code may or may not be available on shared platforms such as Github.
-      * c) If the source code is not available, a binary of the approach has to be available.
+* An accessible API without key, **OR**
+* An accessible API with a key. Thereby, the way to get the key has to be documented and the key itself must free for academic use (see [How to get API keys](https://github.com/AKSW/gerbil/wiki/How-to-get-API-keys)).
+* The software or algorithms underlying the software for publicly available annotators in GERBIL has to be            
+a) Published in a peer-reviewed way,
+b) The source code may or may not be available on shared platforms such as Github.
+c) If the source code is not available, a binary of the approach has to be available.
 
-A description of each annotator is given in the publication and see [API descriptions](https://github.com/AKSW/gerbil/wiki/Available-APIs-and-approaches).
+A description of each annotator is given in the publication and see [API descriptions](https://github.com/AKSW/gerbil/wiki/Available-APIs-and-approaches). If you abide by these restriction, please feel free to (1) implement a wrapper or an interface for your tool and (2) send us a pull request so that your tool can be integrated in the next version of GERBIL.
 
-###Dataset
-1. Everyone can implement a wrapper for a dataset or hand-over his NIF-based dataset to GERBIL via URI, file upload or Dathub upload.
-2. Datasets in GERBIL have to have
-   * i) no licence or
-   * ii) a licence allowing redistribution (since GERBIL sends the datasets to the annotators) for scientific use.
-   * iii) in case of a licence which prevents redistribution, users shall not log the benchmark data.
+###Datasets
+Why is your dataset not part of GERBIL? Well, we also have some restrictions here. Everyone can implement a wrapper for a dataset or hand-over his NIF-based dataset to GERBIL via URI, file upload or Dathub upload.
+Datasets in GERBIL have to have
+i) No licence (in which case we assume them free to use for academic purposes) or
+ii) A licence allowing redistribution (since GERBIL sends the datasets to the annotators) for scientific use.
+iii) In case of a licence which prevents redistribution, the dataset can still be used in GERBIL as the GERBIL users ensure that they will not log the benchmark data.
 
 For each dataset a pointer to the dataset and a short description on how to obtain the dataset will be provided, see [Licenses for datasets](https://github.com/AKSW/gerbil/wiki/Licences-for-datasets).
-
-###Own Annotators
-If a user provides his or her own annotator in whatever format to GERBIL, he or she will not log the datasets or the results. Otherwise, licences conflicts could errupt.
