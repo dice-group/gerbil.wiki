@@ -29,9 +29,9 @@ This is the "old" way to add an annotator. You have to write an adapter for your
 
 For this solution a simple NIF based web service is implemented with which the GERBIL system communicates while the web service acts as a wrapper of the annotator. 
 
-First, you have to get the `gerbil.nif.transfer` library that can be downloaded from http://139.18.2.164/mroeder/gerbil/gerbil.nif.transfer-0.0.1.zip . If you are using maven and extracted the zip file, you can install it locally using
+First, you have to get the `gerbil.nif.transfer` library that can be downloaded from https://github.com/AKSW/gerbil/releases/download/gerbil.nif.transfer-v1.0.0/gerbil.nif.transfer-1.0.0.zip . If you are using maven and extracted the zip file, you can install it locally using
 ```Shell
-mvn install:install-file -Dfile=target/gerbil.nif.transfer-0.0.1.jar -Dpackaging=jar -Djavadoc=target/gerbil.nif.transfer-0.0.1-javadoc.jar -Dsources=target/gerbil.nif.transfer-0.0.1-sources.jar -DpomFile=pom.xml
+mvn install:install-file -Dfile=target/gerbil.nif.transfer-1.0.0.jar -Dpackaging=jar -Djavadoc=target/gerbil.nif.transfer-1.0.0-javadoc.jar -Dsources=target/gerbil.nif.transfer-1.0.0-sources.jar -DpomFile=pom.xml
 ```
 
 The GERBIL project has a branch with the name `SpotWrapNifWS4Test` which can be used as an example of such a NIF based web service. From this example you can copy the class `org.aksw.gerbil.ws4test.SpotlightResource` ( https://github.com/AKSW/gerbil/blob/SpotWrapNifWS4Test/src/main/java/org/aksw/gerbil/ws4test/SpotlightResource.java ) and adapt it in the following way.
