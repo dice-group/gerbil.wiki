@@ -17,7 +17,7 @@ The easiest way to get GERBIL is to download it from GitHub.
 
 If you are using linux, you can simply run `start.sh` which will download the data, extract it and starts the system listening on http://localhost:1234/gerbil .
 
-If you are using another operation system or want to download the data to a specific folder you can get the data from http://139.18.2.164/mroeder/gerbil_data.zip
+If you are using another operation system or want to download the data to a specific folder you can get the data from https://github.com/AKSW/gerbil/releases/download/v1.0.0/gerbil_data.zip
 Please extract the data and configure the system.
 
 ### Configure GERBIL
