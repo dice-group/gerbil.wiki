@@ -8,5 +8,7 @@
 
 ### Babelfy
 ### TagMe
+In order to access this service you need for a key, that is a simple alphanumeric code. To require a new key simply send a mail to the [TagMe mailing list](mailto:tagme@di.unipi.it).
+
 ### KEA
 KEA is a [DBpedia](http://dbpedia.org/) based named entity recognition (NER) and disambiguation (NED) service provided by the [Semantic Technologies Research Group](http://s16a.org/) at [Hasso-Plattner-Institute Potsdam](http://hpi.de/), Germany. To get access and authorization credentials please contact [Jörg Waitelonis](mailto:joerg.waitelonis@hpi.uni-potsdam.de).
