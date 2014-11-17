@@ -1,4 +1,3 @@
-How to get API keys for
 ### NERD
 [NERD](http://nerd.eurecom.fr) is a framework for entity recognition (NER) and entity linking (NEL) built on top of a set of existing annotation systems. NERD offers a Web user interface of an API. To get access to the API you have to create your own key:
 
