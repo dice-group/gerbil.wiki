@@ -1,4 +1,4 @@
-Gerbil uses datasets which are annotated with NIF. NLP Interchange Format (NIF) is an ontology that describes strings. There are some interesting resources where you can find complete wikis and documentation:
+Gerbil uses datasets which are annotated with NIF, the Natural Language Processing Interchange Format. NIF is an ontology that describes strings. There are some interesting resources where you can find complete wikis and documentation:
 
 * [NIF Dashboard](http://dashboard.nlp2rdf.aksw.org/)
 
