@@ -7,7 +7,7 @@
 1. Submit to request your api_key.
 
 ### Babelfy
-To perform more than 100 requests per day for research purposes, you should contact Andrea Moro (moro@di.uniroma1.it) or Roberto Navigli (navigli@di.uniroma1.it) with a description of the project and an estimate of the required requests per day.
+To perform more than 100 requests per day for research purposes, you should contact [Andrea Moro](mailto:moro@di.uniroma1.it) or [Roberto Navigli](mailto:navigli@di.uniroma1.it) with a description of the project and an estimate of the required requests per day.
 
 ### TagMe
 In order to access this service you need for a key, that is a simple alphanumeric code. To require a new key simply send a mail to the [TagMe mailing list](mailto:tagme@di.unipi.it).
