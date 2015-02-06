@@ -24,6 +24,16 @@ Please extract the data and configure the system.
 
 If you have used the `start.sh` script, the system should already be configured. Otherwise you should open `src/main/resources/gerbil.properties` and set `org.aksw.gerbil.DataPath` to the folder containing the data of the extracted `gerbil.zip` file.
 
+### Start GERBIL
+
+GERBIL can simply be started by running the `start.sh` script or running
+```mvn clean tomcat:run```
+
+Note that while starting GERBIL can show the following warning:
+```[main] WARN [org.aksw.gerbil.datasets.datahub.DatahubNIFLoader] - <Couldn't get any datasets with the gerbil tag from DataHubIO. Exception: org.springframework.web.client.HttpClientErrorException: 404 Not Found>```
+
+This warning shouldn't cause any problems and can be ignored.
+
 ## Restrictions
 
 Due to licensing restrictions, we are not allowed to upload the following datasets:
