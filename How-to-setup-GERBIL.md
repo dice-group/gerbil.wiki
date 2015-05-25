@@ -22,7 +22,7 @@ Please extract the data and configure the system.
 
 ### Configure GERBIL
 
-If you have used the `start.sh` script, the system should already be configured. Otherwise you should open `src/main/resources/gerbil.properties` and set `org.aksw.gerbil.DataPath` to the folder containing the data of the extracted `gerbil.zip` file.
+If you have used the `start.sh` script, the system should already be configured. Otherwise you should open `src/main/properties/gerbil.properties` and set `org.aksw.gerbil.DataPath` to the folder containing the data of the extracted `gerbil.zip` file.
 
 ### Start GERBIL
 
