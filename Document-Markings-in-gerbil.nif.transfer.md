@@ -11,7 +11,7 @@ The following RDF prefixes are used in this article
 ## Overview
 
 The following UML diagram shows the interfaces, classes and their relations described in this article.
-
+![hierarchy of marking interfaces and classes](https://raw.githubusercontent.com/AKSW/gerbil/gerbil.nif.transfer/diagrams/importantTypes.png)
 
 ## Interfaces
 
