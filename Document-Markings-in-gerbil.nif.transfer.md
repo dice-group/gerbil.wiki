@@ -1,5 +1,3 @@
-# Markings inside a NIF document
-
 A NIF document object can contain 'Markings' that have further information about single parts of the document, e.g., the position and URL of a named entity. In this article, we want to present the different interaces and classes that the `gerbil.nif.transfer` library offers. Where possible, we added the RDF triples to which an instance of an interface or a class would be translated.
 
 The following RDF prefixes are used in this article
