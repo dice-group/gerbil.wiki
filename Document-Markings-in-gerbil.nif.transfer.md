@@ -17,6 +17,8 @@ The following UML diagram shows the interfaces, classes and their relations desc
 
 ## Interfaces
 
+The interfaces described in this section can be found in the package `org.aksw.gerbil.transfer.nif`.
+
 ### Marking
 
 This is the broadest interface and defines no special methods. Implementing this interface does not really make sense.
@@ -48,6 +50,8 @@ This interface is the combination of the `Meaning` and the `Span` interfaces.
 This interface is the combination of the `TypedMarking` and the `Span` interfaces.
 
 ## Classes
+
+The classes described in this section can be found in the package `org.aksw.gerbil.transfer.nif.data`.
 
 ### Annotation
 
