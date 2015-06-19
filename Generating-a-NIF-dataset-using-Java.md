@@ -16,7 +16,7 @@ String text = "Japan (Japanese: 日本 Nippon or Nihon) is a stratovolcanic arch
 Document document = new DocumentImpl(text, "http://example.org/document0");
 ```
 
-A document has a list of so-called Markings. These are additional information that can be added to the text, e.g., the occurance of a named entity. [A list of available Marking can be found here](https://github.com/AKSW/gerbil/wiki/How-to-generate-a-NIF-dataset).
+A document has a list of so-called Markings. These are additional information that can be added to the text, e.g., the occurance of a named entity. [A list of available Marking can be found here](https://github.com/AKSW/gerbil/wiki/Document-Markings-in-gerbil.nif.transfer).
 
 For our two named entities, we create `TypedNamedEntity` objects and add them to the document.
 ```Java
