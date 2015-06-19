@@ -1,4 +1,4 @@
-This article describes, how a developer could use the classes defined in our `gerbil.nif.transfer` library to generate a dataset using the Natural Language Processing Interchange Format (NIF). Note that this article is neither a complete NIF tutorial nor is our library able to handle all possibilities, classes and properties that are offered by the NIF ontology.
+This article describes, how a developer could use the classes defined in our `gerbil.nif.transfer` library [version 1.1.0](https://github.com/AKSW/gerbil/releases/tag/gerbil.nif.transfer-v1.1.0) to generate a dataset using the Natural Language Processing Interchange Format (NIF). Note that this article is neither a complete NIF tutorial nor is our library able to handle all possibilities, classes and properties that are offered by the NIF ontology.
 
 Throughout this article, we want to use the following text as a small example.
 ```
