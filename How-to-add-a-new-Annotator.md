@@ -1,76 +1,53 @@
-At the moment, there are two possibilities to add a new wrapper for an annotator to GERBIL.
+For adding a new annotator adapter to GERBIL, you should follow these steps
 
-## 1. Find the correct category
+1. Find the correct experiment type for your annotator. You might want to take a look on the [list of experiment types].
+2. Choose the way GERBIL should communicate with your annotator.
+   a. If your annotator can be accessed as a NIF web service, you already finished the implementation part. (highly recommended)
+   b. Else, you will have to implement an adapter for your annotator.
+3. You might want to add the annotator permanently to GERBIL. This is optional if you have chosen 2a.
 
-First, you need to find the correct category for your annotator with respect to the paper of Cornolti et al.[1]:
+## Implement an adapter
 
-* C2W - The annotator adds a list of concepts to a given text (without their position inside the text)
-* Rc2W - The same as C2W but ranks the concepts regarding their importants for the text
-* Sa2W - The same as C2W but adds a score to every concept
-* D2W - The annotator gets a text with marked named entities and links these named entities to Wikipedia
-* A2W - The annotator gets a text, searches for named entities and links them to Wikipedia
-* Sa2W - The same as A2W but every named entity gets a score
+You will have to write an adapter class that manages the communication with your annotator. This class should implement the interface according to the experiment type you have chosen.
 
-[1] http://dl.acm.org/citation.cfm?id=2488411 . 
+| Type | Interface |
+|:-----|:---------|
+|A2KB |[`org.aksw.gerbil.annotator.A2KBAnnotator`](https://github.com/AKSW/gerbil/blob/master/src/main/java/org/aksw/gerbil/annotator/A2KBAnnotator.java) |
+|C2KB |[`org.aksw.gerbil.annotator.C2KBAnnotator`](https://github.com/AKSW/gerbil/blob/master/src/main/java/org/aksw/gerbil/annotator/C2KBAnnotator.java) |
+|D2KB |[`org.aksw.gerbil.annotator.D2KBAnnotator`](https://github.com/AKSW/gerbil/blob/master/src/main/java/org/aksw/gerbil/annotator/D2KBAnnotator.java) |
+|ERec |[`org.aksw.gerbil.annotator.EntityRecognizer`](https://github.com/AKSW/gerbil/blob/master/src/main/java/org/aksw/gerbil/annotator/EntityRecognizer.java) |
+|ETyping |[`org.aksw.gerbil.annotator.EntityTyper`](https://github.com/AKSW/gerbil/blob/master/src/main/java/org/aksw/gerbil/annotator/EntityTyper.java) |
+|OKETask1 |[`org.aksw.gerbil.annotator.OKETask1Annotator`](https://github.com/AKSW/gerbil/blob/master/src/main/java/org/aksw/gerbil/annotator/OKETask1Annotator.java) |
+|OKETask2 |[`org.aksw.gerbil.annotator.OKETask2Annotator`](https://github.com/AKSW/gerbil/blob/master/src/main/java/org/aksw/gerbil/annotator/OKETask2Annotator.java) |
 
-## 2. Implementing an Adapter
+You might want to have a look at the already existing adapter implementations that you can find in this package https://github.com/AKSW/gerbil/tree/master/src/main/java/org/aksw/gerbil/annotator/impl .
 
-At first you need to implement an adapter that will be used to communicate with the annotator.
+If you already have an adapter that fits to the BAT-Framework, it is possible to use this adapter with GERBIL, too. However, this is not recommended since the results using such a wrapper for a BAT-Framework adapter might be worse than implementing a new one.
 
-### Solution A: a BAT-Framework adapter (deprecated)
+## Add the annotator permanently
 
-This is the "old" way to add an annotator. You have to write an adapter for your system implementing its category, e.g., 'Sa2WSystem'. But for this implementation you have to take a closer look at the BAT-Framework itself. Therefore, you can examine already existing adapters like the one for Spotlight or AGDISTIS.
+If your annotator can be accessed as a NIF web service, you won't need to perform this step since you already can add your annotator as a NIF-based web service during the configuration of a GERBIL experiment. If you want to add it permanently or you have chosen to implement a new adapter class, you will have to add your annotator to the [`annotator.properties`](https://github.com/AKSW/gerbil/blob/master/src/main/properties/annotators.properties) file.
 
-**Note** Using this solution forces you to perform step 3.
-
-**Note** In the next version, adding a new GERBIL adapter will be much more easy. Stay tuned!
-
-### Solution B: a NIF based web service
-
-For this solution a simple NIF based web service is implemented with which the GERBIL system communicates while the web service acts as a wrapper of the annotator. 
-
-First, you have to get the `gerbil.nif.transfer` library that can be downloaded from https://github.com/AKSW/gerbil/releases/download/gerbil.nif.transfer-v1.0.0/gerbil.nif.transfer-1.0.0.zip . If you are using maven and extracted the zip file, you can install it locally using
-```Shell
-mvn install:install-file -Dfile=target/gerbil.nif.transfer-1.0.0.jar -Dpackaging=jar -Djavadoc=target/gerbil.nif.transfer-1.0.0-javadoc.jar -Dsources=target/gerbil.nif.transfer-1.0.0-sources.jar -DpomFile=pom.xml
+Let's assume that we have a NIF-based web service that we want to add permanently. Than we could add the following lines to the properties file.
 ```
-
-The GERBIL project has a branch with the name `SpotWrapNifWS4Test` which can be used as an example of such a NIF based web service. From this example you can copy the class `org.aksw.gerbil.ws4test.SpotlightResource` ( https://github.com/AKSW/gerbil/blob/SpotWrapNifWS4Test/src/main/java/org/aksw/gerbil/ws4test/SpotlightResource.java ) and adapt it in the following way.
-```Java
-        // ... this is only the parsing of an incoming document
-        Document document;
-        try {
-            document = parser.getDocumentFromNIFReader(inputReader);
-        } catch (Exception e) {
-            LOGGER.error("Exception while reading request.", e);
-            return "";
-        }
-        // If your system is only for entity linking, the document object
-        // should already contain a list of markings
-        List<Marking> markings = document.getMarkings();
-        String text = document.getText();
-
-        // Now we have the text and a list of markings (this could be
-        // empty or contain Span objects which would mark the named
-        // entities inside the text) and could call you system for
-        // performing the entity linking task...
-
-        // ... as result a list of NamedEntity or ScoredNamedEntity objects
-        // should be created for the A2W or Sa2W tasks respectively. For
-        // C2W, Rc2W or Sc2W you should create a list of Annotations or
-        // ScoredAnnotations
-        List<Marking> entities = new ArrayList<Marking>(markings.size());
-        entities.add(new NamedEntity( ... ));
-
-        // ... this new list is added to the document and the document is
-        // send back to GERBIL
-        document.setMarkings(entities);
-        String nifDocument = creator.getDocumentAsNIFString(document);
-        return nifDocument;
+### My own annotator (MOA)
+org.aksw.gerbil.annotator.MOA.annotateURL=http://example.org/annotate
+org.aksw.gerbil.annotators.definition.MOA.name=My own Annotator
+org.aksw.gerbil.annotators.definition.MOA.experimentType=A2KB
+org.aksw.gerbil.annotators.definition.MOA.cacheable=true
+org.aksw.gerbil.annotators.definition.MOA.class=org.aksw.gerbil.annotator.impl.nif.NIFBasedAnnotatorWebservice
+org.aksw.gerbil.annotators.definition.MOA.constructorArgs=${org.aksw.gerbil.annotator.MOA.annotateURL}
 ```
-After deploying the web service, it is already able to communicate with GERBIL without performing the third step. You simply have to insert its URL at the configuration screen of an experiment.
+It can be seen, that we have to define the name, the experiment type, a flag whether the results should be cached, the class of the annotator and the constructor arguments for that class. Note that these constructor arguments are always interpreted as Strings and should be comma separated.
 
-## 3. Adding the annotator permanently (optional)
-
-If you have chosen solution B at the former step, you won't need to perform this step since you already can add your annotator as a NIF-based web service during the configuration of a GERBIL experiment. If you want to add it permanently or you have chosen solution A, you will have to create an `AnnotatorConfiguration`. For this step you can simply take a look at the already existing configurations of Spotlight or AGDISTIS.
-
-Afterwards, you will have to add your annotator configuration to the `getInstance()` method of the class `org.aksw.gerbil.utils.AnnotatorMapping`. We know that this solution is not really good and in the future weeks we will replace it by a novel solution.
+In some special cases it might be useful to define an annotator multiple times. Let's assume that our annotator can perform not only the A2KB task but it has an additional URL for linking entities (D2KB). Thus, we have to define it a second time.
+**Note** that this second definition is necessary, because we use two different URLs for the different tasks. If we would use always the same URL, this second definition is not needed since every A2KB annotator can be used in a D2KB experiment.
+```
+org.aksw.gerbil.annotator.MOA.linkURL=http://example.org/annotate
+org.aksw.gerbil.annotators.definition.MOA2.name=My own Annotator
+org.aksw.gerbil.annotators.definition.MOA2.experimentType=D2KB
+org.aksw.gerbil.annotators.definition.MOA2.cacheable=true
+org.aksw.gerbil.annotators.definition.MOA2.class=org.aksw.gerbil.annotator.impl.nif.NIFBasedAnnotatorWebservice
+org.aksw.gerbil.annotators.definition.MOA2.constructorArgs=${org.aksw.gerbil.annotator.MOA.linkURL}
+```
+It can be seen that our second annotator definition has different keys (`*.MAO2.*` instead of `*.MAO.*`) but the same name as the first one. Thus, GERBIL identifies this as the same annotator but as a different configuration for another experiment type.
