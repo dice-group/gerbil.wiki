@@ -1,0 +1,27 @@
+To benchmark an annotator using GERBIL we recommend to implement your annotatora as NIF-based web service.
+
+As a very simple example for such a web service, we created the `SpotWrapNifWS4Test` project branch. In this branch, a client of DBpedia Spotlight is wrapped as NIF-based web service. However, it might be helpful to see how such a web service might work.
+The important part of this example is the [`SpotlightResource.java`](https://github.com/AKSW/gerbil/blob/SpotWrapNifWS4Test/src/main/java/org/aksw/gerbil/ws4test/SpotlightResource.java) class. It contains the parsing of the request and the generation of the response. The important steps are the following.
+```Java
+        Reader inputReader;
+        // 1. Generate a Reader, an InputStream or a simple String that contains the NIF
+        // send by GERBIL
+        // 2. Parse the NIF using a Parser (currently, we use only Turtle)
+        TurtleNIFDocumentParser parser = new TurtleNIFDocumentParser();
+        Document document;
+        try {
+            document = parser.getDocumentFromNIFReader(inputReader);
+        } catch (Exception e) {
+            LOGGER.error("Exception while reading request.", e);
+            return "";
+        }
+        // 3. use the text and maybe some Markings sent by GERBIL to generate your Markings 
+        // (a.k.a annotations) depending on the task you want to solve
+        // 4. Add your generated Markings to the document
+        document.setMarkings(new ArrayList<Marking>(client.annotateSavely(document)));
+        // 5. Generate a String containing the NIF and send it back to GERBIL
+        TurtleNIFDocumentCreator creator = new TurtleNIFDocumentCreator();
+        String nifDocument = creator.getDocumentAsNIFString(document);
+        return nifDocument;
+```
+Note that this example uses our [`gerbil.nif.transfer`](https://github.com/AKSW/gerbil/releases/tag/gerbil.nif.transfer-v1.2.0) library. The `Markings` like named entities that can be added to the document can be found [here](https://github.com/AKSW/gerbil/wiki/Document-Markings-in-gerbil.nif.transfer).
