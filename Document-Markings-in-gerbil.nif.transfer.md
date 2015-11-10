@@ -47,6 +47,10 @@ This interface is the combination of the `Meaning` and the `Span` interfaces.
 
 This interface is the combination of the `TypedMarking` and the `Span` interfaces.
 
+### ScoredSpan
+
+This interface is the combination of the `ScoredMarking` and the `Span` interfaces.
+
 ## Classes
 
 The classes described in this section can be found in the package `org.aksw.gerbil.transfer.nif.data`.
@@ -62,6 +66,10 @@ This class extends the `Annotation` class by implementing the `ScoredMarking` in
 ### SpanImpl
 
 This class implements the `Span` interface.
+
+### ScoredSpanImpl
+
+This class extends the `SpanImpl` class and implements the `ScoredSpan` interface.
 
 ### NamedEntity
 
