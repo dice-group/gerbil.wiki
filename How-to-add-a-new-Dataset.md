@@ -1,23 +1,26 @@
 At the moment, there are two possibilities to add a new dataset to GERBIL.
+* transforming your dataset into a NIF file or
+* implement an own `Dataset` class
+
+Note that generating a NIF file is the recommended way. Otherwise you have to add you dataset permanently to GERBIL (step 3). 
+
+For both ways you might have to perform some of the following steps.
 
 ## 1. Find the correct category
 
-First, you need to find the correct category for your dataset with respect to the paper of Cornolti et al. [1]:
+First, you need to find the correct Experiment Type for your dataset. The types are described [here](https://github.com/AKSW/gerbil/wiki/Experiment-types).
 
-* If your dataset has named entities annotated (position and URI), your dataset can be used for A2W
-* If your dataset has only tags added to the documents containing entities mentioned inside the text, your dataset can be used for C2W
+For example:
+* if your dataset has named entities annotated (position and URI), your dataset can be used for A2KB.
+* If your dataset has only tags added to the documents containing entities mentioned inside the text, your dataset can be used for C2KB
 
-[1] http://dl.acm.org/citation.cfm?id=2488411 
+## 2. Prepare your dataset
 
-## 2. Implementing an Adapter
+You can either generate a NIF file containing your dataset or implement an adapter for it.
 
-At first you need to implement an adapter that will be used to load your dataset.
+### Solution A: implement an adapter
 
-### Solution A: a BAT-Framework adapter
-
-You have to write an adapter for your dataset implementing its category, i.e., `A2WDataset` or `C2WDataset`. But for this implementation you have to take a closer look at the BAT-Framework itself. Therefore, you can examine already existing adapters like `it.acubelab.batframework.datasetPlugins.IITBDataset`.
-
-Afterwards, you will have to create an `DatasetConfiguration`. For this step, you can simply take a look at the already existing configurations of IITB or others. After that, you will have to add your dataset configuration to the `getInstance()` method of the class `org.aksw.gerbil.utils.DatasetMapping`. We know that this solution is not really good and in the future weeks we will replace it by a novel solution.
+You have to write an adapter implementing the `Dataset` interface. You might want to examine already existing adapters like [`org.aksw.gerbil.dataset.impl.msnbc.MSNBCDataset`](https://github.com/AKSW/gerbil/blob/master/src/main/java/org/aksw/gerbil/dataset/impl/msnbc/MSNBCDataset.java). Afterwards, you will have follow step 3 to register your dataset enabling the GERBIL system to find it.
 
 ### Solution B: a NIF dataset
 
@@ -49,4 +52,18 @@ For this solution, you have to transform your dataset into the NLP Interchanged 
                 itsrdf:taSource "DBpedia_en_3.9"^^xsd:string .
 ```
 
-After creating the NIF file, the dataset should be added to the enum `org.aksw.gerbil.datasets.KnownNIFFileDatasetConfig.NIFDatasets` and a property `org.aksw.gerbil.datasets.KnownNIFFileDatasetConfig.<dataset-name>` pointing to the file should be added to the `gerbil.properties` file.
+For this step the articles https://github.com/AKSW/gerbil/wiki/How-to-generate-a-NIF-dataset and https://github.com/AKSW/gerbil/wiki/Generating-a-NIF-dataset-using-Java could be useful.
+
+After creating the NIF file, the dataset already can be used for experiments by uploading it through the user interface. However, if the dataset should be added permanently, step 3 should be performed.
+
+## 3. Add it permanently
+
+Adding a dataset permanently means that it can be chosen from the list of known datasets in the GUI. Therefore, the configuration of the dataset has to be added to the [`datasets.properties`](https://github.com/AKSW/gerbil/blob/master/src/main/properties/datasets.properties) file. A configuration of an example NIF-based dataset could look like:
+```
+org.aksw.gerbil.datasets.definition.MyDataset.name=My first dataset
+org.aksw.gerbil.datasets.definition.MyDataset.class=org.aksw.gerbil.dataset.impl.nif.FileBasedNIFDataset
+org.aksw.gerbil.datasets.definition.MyDataset.constructorArgs=a/path/to/my/dataset.ttl
+org.aksw.gerbil.datasets.definition.MyDataset.cacheable=true
+org.aksw.gerbil.datasets.definition.MyDataset.experimentType=A2KB
+```
+It can be seen that all properties start with `org.aksw.gerbil.datasets.definition`, followed by a key that identifies properties of this example dataset. The properties define the name of the dataset, the class that is used to load the dataset and the constructor argument with which the class instance is created. In this example, we use one of the constructors of the `FileBasedNIFDataset` that needs the path to the NIF file. The last two properties define that results for this dataset can be cached and that it can be used for A2KB experiments.
