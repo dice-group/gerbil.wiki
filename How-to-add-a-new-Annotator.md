@@ -2,7 +2,7 @@ For adding a new annotator adapter to GERBIL, you should follow these steps
 
 1. Find the correct experiment type for your annotator. You might want to take a look on the [list of experiment types](https://github.com/AKSW/gerbil/wiki/Experiment-types).
 2. Choose the way GERBIL should communicate with your annotator.
-   1. If your annotator can be accessed as a NIF web service, you already finished the implementation part. (highly recommended)
+   1. If your annotator can be accessed as a [NIF-based web service](https://github.com/AKSW/gerbil/wiki/How-to-create-a-NIF-based-web-service), you already finished the implementation part. (highly recommended)
    2. Else, you will have to implement an adapter for your annotator.
 3. You might want to add the annotator permanently to GERBIL. This is optional if you have chosen 2.i.
 
