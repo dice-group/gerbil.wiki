@@ -13,7 +13,7 @@ In GERBIL an entity is allowed to have not only one single but a set of URIs ass
 After an entity has been read from a gold standard or the answer of an annotator, its URI set is extended by retrieving additional URIs for this entity. This can be done by
 * using `owl:sameAs` triples defined inside the gold standard or the annotators response,
 * dereferencing the URI and search for triples containing `owl:sameAs` as property or
-* using existing mappings between established KBs, e.g., entity mappings between DBpedia and YAGO. (not implemented but possible)
+* using existing mappings between established KBs, e.g., entity mappings between DBpedia and YAGO. (not implemented yet ;) but possible)
 
 ### URI classification
 
