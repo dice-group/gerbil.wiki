@@ -1,4 +1,4 @@
-This is a brief explanation of the implementation of the Precision, Recall and F1-measures in GERBIL with a focus on its corner cases.
+This is a brief explanation of the implementation of the Precision, Recall and F1-measures in GERBIL with a focus on its special cases.
 
 ### Dividing by 0
 
