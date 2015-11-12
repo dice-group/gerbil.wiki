@@ -10,7 +10,7 @@ In GERBIL we implemented a [URI matching](https://github.com/AKSW/gerbil/wiki/UR
 
 ### General integration of Sx2KB tasks
 
-The BAT-Framework distinguishes between Sa2KB and A2KB tasks as well as Sc2KB and C2KB tasks. In both cases, the evaluation of the Sx2KB task expects the annotator to add confidence scores to the results. After that the evaluation of the corresponding x2KB task is run several times to find a threshold for the confidence score that maximizes the F1-score. During the first year of GERBIL, we made the experience that this distinction is not useful. Thus, we implemented a general integration of confidence value handling in all experiment tasks - not only A2KB or C2KB - and removed the experiment types Sa2KB as well as Sc2KB.
+The BAT-Framework distinguishes between Sa2KB and A2KB tasks as well as Sc2KB and C2KB tasks. In both cases, the evaluation of the Sx2KB task expects the annotator to add confidence scores to the results. After that the evaluation of the corresponding x2KB task is run several times to find a threshold for the confidence score that maximizes the F1-score. During the first year of GERBIL, we made the experience that this distinction is not useful. Thus, we implemented a general integration of confidence value handling in all experiment tasks. That means, that confidence values added to annotations are considered in all experiments - not only A2KB or C2KB. Because of this integration, we removed the experiment types Sa2KB and Sc2KB.
 
 ### Removing of Rc2KB
 
