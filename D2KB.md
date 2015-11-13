@@ -7,7 +7,7 @@ A document with already marked entities. The example NIF document below shows th
 <http://example.org/document-1#char=0,52>
         a                     nif:RFC5147String , nif:String , nif:Context ;
         nif:beginIndex        "0"^^xsd:nonNegativeInteger ;
-        nif:endIndex          "146"^^xsd:nonNegativeInteger ;
+        nif:endIndex          "52"^^xsd:nonNegativeInteger ;
         nif:isString          "Today, Barack Obama visited Berlin and met John Doe."@en .
 		
 <http://example.org/document-1#char=7,19>
@@ -39,7 +39,7 @@ A document with marked entities that have an URI assigned to them. The NIF docum
 <http://example.org/document-1#char=0,52>
         a                     nif:RFC5147String , nif:String , nif:Context ;
         nif:beginIndex        "0"^^xsd:nonNegativeInteger ;
-        nif:endIndex          "146"^^xsd:nonNegativeInteger ;
+        nif:endIndex          "52"^^xsd:nonNegativeInteger ;
         nif:isString          "Today, Barack Obama visited Berlin and met John Doe."@en .
 		
 <http://example.org/document-1#char=7,19>
