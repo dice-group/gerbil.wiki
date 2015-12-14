@@ -8,7 +8,7 @@ In this section, we want to show some of the core concepts of NIF that might be 
 
 In NIF, additional information about a part of a text, e.g., information about a named entity inside the text, can be added by using an RDF node that points to the texts RDF node with the `nif:referenceContext` property. Note that the texts RDF node has to have the type `nif:Context`.
 
-
+![](http://139.18.2.164/mroeder/gerbil/referenceContext_concept.png)
 
 #### URIs
 
@@ -23,6 +23,20 @@ int length = text.codePointCount(0, text.length());
 ```
 
 Note that - like in Java - the end position of a String in NIF is the first position behind the String.
+
+#### NIF properties
+
+In the following table, there are some helpful properties that can be used to express features of an annotation.
+
+| Property | Meaning | Comment |
+|----------|---------|---------|
+|`nif:anchorOf` |Contains the String the annotation is referencing inside the referenced text. |optional |
+|`nif:beginIndex` |Defines the start position of the String. |mandatory |
+|`nif:endIndex` |Defines the first position after the String. |mandatory |
+|`nif:referenceContext` |References the text to which this annotation belongs to. |mandatory |
+|`ITSRDF.taClassRef` |References to URIs defining the type of the String. |should be present in the result of entity typing tasks |
+|`ITSRDF.taConfidence` |Defines a confidence value for this annotation. |optional |
+|`itsrdf:taIdentRef` |References to URIs defining the meaning of the String. |should be present in the result of linking tasks |
 
 ### NIF document in GERBIL
 
