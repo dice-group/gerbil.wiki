@@ -1,6 +1,13 @@
-To benchmark an annotator using GERBIL we recommend to implement your annotatora as NIF-based web service.
+To benchmark an annotator using GERBIL we recommend to implement your annotator as NIF-based web service.
 
-As a very simple example for such a web service, we created the `SpotWrapNifWS4Test` project branch. In this branch, a client of DBpedia Spotlight is wrapped as NIF-based web service. However, it might be helpful to see how such a web service might work.
+### Communication
+
+The communication between GERBIL and your web service is done using HTTP. Every document that should be annotated by your web service, will be sent inside a single POST request. The body of the request contains the [NIF document](https://github.com/AKSW/gerbil/wiki/NIF#nif-document-in-gerbil) as RDF data.
+
+The serialization of the RDF should be present in the `content` header of the request. Currently, only Turtle (`application/x-turtle`) is supported. Note that the same serialization is expected inside the response.
+
+### Example using gerbil.nif.transfer
+As a very simple example for such a web service, we created the `SpotWrapNifWS4Test` project branch. In this branch, a client of DBpedia Spotlight is wrapped as NIF-based web service using our `gerbil.nif.transfer` library. However, it might be helpful to see how such a web service might work.
 The important part of this example is the [`SpotlightResource.java`](https://github.com/AKSW/gerbil/blob/SpotWrapNifWS4Test/src/main/java/org/aksw/gerbil/ws4test/SpotlightResource.java) class. It contains the parsing of the request and the generation of the response. The important steps are the following.
 ```Java
         Reader inputReader;
