@@ -25,6 +25,14 @@ We can summarize that micro measures show the performance over the set of all an
 
 It can be seen that while the micro measure are all 0, the macro measures are 1/3.
 
+### InKB, EE and GSInKB
+
+The calculated precision, recall and F1-measure scores are calculated using all true positive, false positive and false negative counts. Beside these general scores, there are some special scores that focus on a certain part of the gold standard and annotator response.
+
+The InKB scores are considering only those entities that have at least one URI that is part of a well-known knowledge base (KB). The EE scores are the opposite of the InKB scores. They consider only those entities that have no URI of the KB.
+
+The GSInKB scores are focussing on those entities that are linked to the KB inside the gold standard. Entities marked by the annotator are only considered if they overlap with the InKB entities of the gold standard.
+
 ### References
 
 [1] Ricardo Usbeck, Michael Röder, Axel-Cyrille Ngonga Ngomo, Ciro Baron, Andreas Both, Martin Brümmer, Diego Ceccarelli, Marco Cornolti, Didier Cherix, Bernd Eickmann, Paolo Ferragina, Christiane Lemke, Andrea Moro, Roberto Navigli, Francesco Piccinno, Giuseppe Rizzo, Harald Sack, René Speck, Raphaël Troncy, Jörg Waitelonis und Lars Wesemann. _GERBIL -- General Entity Annotation Benchmark Framework_. In Proceedings of the International World Wide Web Conference (WWW) (Practice & Experience Track), ACM (2015).
