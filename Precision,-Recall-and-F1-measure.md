@@ -23,7 +23,7 @@ We can summarize that micro measures show the performance over the set of all an
 | sums (micro) | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
 | avg  (macro) | - | - | - | - | 1/3 | 1/3 | 1/3 |
 
-It can be seen that while the micro measure are all 0, the macro measures are 1/3.
+It can be seen that while the micro measures are all 0, the macro measures are 1/3.
 
 ### InKB, EE and GSInKB
 
