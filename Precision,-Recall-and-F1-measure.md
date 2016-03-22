@@ -31,7 +31,7 @@ The calculated precision, recall and F1-measure scores are calculated using all 
 
 The InKB scores are considering only those entities that have at least one URI that is part of a well-known knowledge base (KB). The EE scores are the opposite of the InKB scores. They consider only those entities that have no URI of the KB.
 
-The GSInKB scores are focussing on those entities that are linked to the KB inside the gold standard. Entities marked by the annotator are only considered if they overlap with the InKB entities of the gold standard.
+The GSInKB scores are focussing on those entities that are linked to the KB inside the gold standard. Entities marked by the annotator are only considered if they overlap with the InKB entities of the gold standard. The aim of these scores is to show the performance of an annotator in a D2KB experiment without taking emerging entities into account.
 
 ### References
 
