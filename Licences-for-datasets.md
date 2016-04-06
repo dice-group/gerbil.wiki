@@ -12,6 +12,7 @@
 | :-------: |----------|:------------- | :--:| 
 | A2KB  |news      |  CC BY 4.0     |en  |
 * http://www.yovisto.com/labs/ner-benchmarks/
+* This dataset is already included in gerbil_data.zip
 
 ### CoNLL2003       
 | Task      |Type      | License  |Language     |
@@ -39,7 +40,7 @@
 | :-------: |----------|:------------- | :--:|
 | A2KB      |      | CoNLL Licence       |en  |
 * https://www.mpi-inf.mpg.de/departments/databases-and-information-systems/research/yago-naga/aida/downloads/ 
-* Installation: the implemented adapter for the AIDA/CoNLL dataset expects the following file
+* This dataset is not included in gerbil_data.zip. Installation: the implemented adapter for the AIDA/CoNLL dataset expects the following file
 ```
 gerbil_data/datasets/aida/AIDA-YAGO2-dataset-update.tsv
 ```
@@ -51,7 +52,7 @@ gerbil_data/datasets/aida/AIDA-YAGO2-dataset-update.tsv
 
 * https://catalog.ldc.upenn.edu/LDC2002T31      
 * Graff, D. 2002. The AQUAINT corpus of English news text. Technical report, Linguistic Data Consortium, Philadelphia, PA, USA.   
-* Installation: the implemented adapter for the AQUAINT dataset expects the following folders
+* This dataset is already included in gerbil_data.zip. Installation: the implemented adapter for the AQUAINT dataset expects the following folders
 ```
 gerbil_data/datasets/AQUAINT/RawTexts
 gerbil_data/datasets/AQUAINT/Problems
