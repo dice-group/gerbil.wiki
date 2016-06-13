@@ -10,7 +10,7 @@
 To perform more than 100 requests per day for research purposes, you should contact [Andrea Moro](mailto:moro@di.uniroma1.it) or [Roberto Navigli](mailto:navigli@di.uniroma1.it) with a description of the project and an estimate of the required requests per day.
 
 ### TagMe
-In order to access this service you need for a key, that is a simple alphanumeric code. To require a new key simply send a mail to the [TagMe mailing list](mailto:tagme@di.unipi.it).
+Since June 2016, TagMe is hosted by the D4Science Infrastructure. To obtain access you need to create a D4Science account (or use an existing account) and get a Service Authorization Token as described [here](https://tagme.d4science.org/tagme/tagme_help.html).
 
 ### KEA
 KEA is a [DBpedia](http://dbpedia.org/) based named entity recognition (NER) and disambiguation (NED) service provided by the [Semantic Technologies Research Group](http://s16a.org/) at [Hasso-Plattner-Institute Potsdam](http://hpi.de/), Germany. To get access and authorization credentials please contact [Jörg Waitelonis](mailto:joerg.waitelonis@hpi.uni-potsdam.de).
