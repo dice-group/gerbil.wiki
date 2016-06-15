@@ -76,3 +76,9 @@ The linked entities returned by the annotator are matched against the gold stand
 
 ### Handling of higher order annotators
 Annotators of "higher order" are annotators that can handle more complex tasks than the D2KB task, e.g., A2KB. Those annotators can still take part in an D2KB experiment even if they do not explicitly use the already marked entities. The response of these annotators is filtered using a strong annotation match filter. Thus, all entities that do not exactly match one of the marked entities in the gold standard are removed from the response of the annotator before it is evaluated.
+
+It might become clearer with an example.
+```
+President Barack Obama met Angela Merkel in Berlin, yesterday."
+```
+Lets assume the word sets `President Barack Obama`, `Angela Merkel` and `Berlin` have been marked as entities in the gold standard. Our example A2KB system returns `Barack Obama`, `Angela Merkel`, `Berlin` and `yesterday` where the URIs of the first three annotations exactly match the URIs given in the gold standard. Before comparing the annotations of the system with those given by the gold standard, the two annotations `Barack Obama` and `yesterday` are removed since their positions do not exactly match the positions of gold standard annotations. The remaining two annotations are counted as true positives while the missing annotation `President Barack Obama` is counted as false negativeleading to a precision of 1.0 and a recall of 2/3.
