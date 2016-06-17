@@ -19,14 +19,14 @@ A document with already marked entities. The example NIF document below shows th
 		
 <http://example.org/document-1#char=28,34>
         a                     nif:RFC5147String , nif:String ;
-        nif:anchorOf          "Barack Obama"@en ;
+        nif:anchorOf          "Berlin"@en ;
         nif:beginIndex        "28"^^xsd:nonNegativeInteger ;
         nif:endIndex          "34"^^xsd:nonNegativeInteger ;
         nif:referenceContext  <http://example.org/document-1#char=0,52> 
 		
 <http://example.org/document-1#char=43,51>
         a                     nif:RFC5147String , nif:String ;
-        nif:anchorOf          "Barack Obama"@en ;
+        nif:anchorOf          "John Doe"@en ;
         nif:beginIndex        "43"^^xsd:nonNegativeInteger ;
         nif:endIndex          "51"^^xsd:nonNegativeInteger ;
         nif:referenceContext  <http://example.org/document-1#char=0,52> ;
@@ -52,7 +52,7 @@ A document with marked entities that have an URI assigned to them. The NIF docum
 		
 <http://example.org/document-1#char=28,34>
         a                     nif:RFC5147String , nif:String ;
-        nif:anchorOf          "Barack Obama"@en ;
+        nif:anchorOf          "Berlin"@en ;
         nif:beginIndex        "28"^^xsd:nonNegativeInteger ;
         nif:endIndex          "34"^^xsd:nonNegativeInteger ;
         nif:referenceContext  <http://example.org/document-1#char=0,52> ;
@@ -60,7 +60,7 @@ A document with marked entities that have an URI assigned to them. The NIF docum
 		
 <http://example.org/document-1#char=43,51>
         a                     nif:RFC5147String , nif:String ;
-        nif:anchorOf          "Barack Obama"@en ;
+        nif:anchorOf          "John Doe"@en ;
         nif:beginIndex        "43"^^xsd:nonNegativeInteger ;
         nif:endIndex          "51"^^xsd:nonNegativeInteger ;
         nif:referenceContext  <http://example.org/document-1#char=0,52> ;
