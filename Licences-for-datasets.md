@@ -21,6 +21,13 @@
 * http://www.cnts.ua.ac.be/conll2003/
 * This dataset is already included in gerbil_data.zip
 
+### Microposts2013
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:|
+| A2KB       |microposts| CC BY-NC-SA 3.0  |en |
+* http://oak.dcs.shef.ac.uk/msm2013/ie_challenge/MSM2013-CEChallengeFinal.zip
+* Needs to be added to gerbil_data.zip
+
 ### Microposts2014
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
