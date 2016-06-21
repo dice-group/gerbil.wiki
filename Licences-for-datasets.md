@@ -14,6 +14,13 @@
 * http://www.yovisto.com/labs/ner-benchmarks/
 * This dataset is already included in gerbil_data.zip
 
+### Derczynski
+| Task      |Type      | License  |Language     |        
+| :-------: |----------|:------------- | :--:| 
+| A2KB  | microposts      |  ?     |en  |
+* http://www.derczynski.com/sheffield/resources/ipm_nel.tar.gz
+* Needs to be added to gerbil_data.zip
+
 ### CoNLL2003       
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
