@@ -38,7 +38,7 @@
 ### Microposts2014
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| SA2KB      |microposts| Twitter license  |en |
+| A2KB      |microposts| Twitter license  |en |
 * http://www.scc.lancs.ac.uk/microposts2014/challenge/dataset/microposts2014-neel_challenge_gs.zip
 * This dataset is already included in gerbil_data.zip
 
@@ -63,7 +63,7 @@ The adapter is working with the original `AIDA-YAGO2-dataset.tsv` file as well. 
 ### AQUAINT
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| SA2KB      |Type      | LDC User Agreement for Non-Members      |en  | 
+| A2KB      |Type      | LDC User Agreement for Non-Members      |en  | 
 
 * https://catalog.ldc.upenn.edu/LDC2002T31      
 * Graff, D. 2002. The AQUAINT corpus of English news text. Technical report, Linguistic Data Consortium, Philadelphia, PA, USA.   
@@ -90,7 +90,7 @@ gerbil_data/datasets/AQUAINT/Problems
 ### MSNBC 
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| SA2KB     |news      | ?      |en  |
+| A2KB     |news      | ?      |en  |
 * http://cogcomp.cs.illinois.edu/page/resource_view/4
 * This dataset is already included in gerbil_data.zip
 
