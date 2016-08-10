@@ -58,6 +58,7 @@
 ```
 gerbil_data/datasets/aida/AIDA-YAGO2-dataset-update.tsv
 ```
+The adapter is working with the original `AIDA-YAGO2-dataset.tsv` file as well. The differences between the original and the updated file seem to be the replacement of YAGO URL paths with IDs. However, our adapter does not use these values.
  
 ### AQUAINT
 | Task      |Type      | License  |Language     |
@@ -66,7 +67,7 @@ gerbil_data/datasets/aida/AIDA-YAGO2-dataset-update.tsv
 
 * https://catalog.ldc.upenn.edu/LDC2002T31      
 * Graff, D. 2002. The AQUAINT corpus of English news text. Technical report, Linguistic Data Consortium, Philadelphia, PA, USA.   
-* This dataset is already included in gerbil_data.zip. Installation: the implemented adapter for the AQUAINT dataset expects the following folders
+* This dataset is not included in gerbil_data.zip. Installation: the implemented adapter for the AQUAINT dataset expects the following folders
 ```
 gerbil_data/datasets/AQUAINT/RawTexts
 gerbil_data/datasets/AQUAINT/Problems
