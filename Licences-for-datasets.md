@@ -107,3 +107,9 @@ gerbil_data/datasets/AQUAINT/Problems
 | A2KB       |      | CC-by-SA-NC 4.0 International License      |en  |
 * https://github.com/AKSW/n3-collection
 * This dataset is already included in gerbil_data.zip
+
+### UMBC
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:|
+| ERec       | news      | ?     |en  |
+* http://cs.jhu.edu/~mdredze/datasets/twitter_ner.zip
