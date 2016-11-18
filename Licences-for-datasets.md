@@ -108,6 +108,19 @@ gerbil_data/datasets/AQUAINT/Problems
 * https://github.com/AKSW/n3-collection
 * This dataset is already included in gerbil_data.zip
 
+### Senseval 2
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:|
+| ERec      | ?      | ?     |en  |
+* ???
+
+### Senseval 3
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:|
+| ERec      | ?      | ?     |en  |
+* ???
+
+
 ### UMBC
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
