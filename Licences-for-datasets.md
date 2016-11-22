@@ -126,3 +126,11 @@ gerbil_data/datasets/AQUAINT/Problems
 | :-------: |----------|:------------- | :--:|
 | ETyping      | news      | ?     |en  |
 * http://cs.jhu.edu/~mdredze/datasets/twitter_ner.zip
+
+
+### WSDM
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:|
+| C2KB      | microposts     | ?     |en  |
+* https://github.com/AKSW/gerbil/issues/46
+* http://edgar.meij.pro/dataset-adding-semantics-microblog-posts/?utm_source=bit.ly&utm_medium=linked&utm_campaign=myblog
