@@ -42,6 +42,19 @@
 * http://www.scc.lancs.ac.uk/microposts2014/challenge/dataset/microposts2014-neel_challenge_gs.zip
 * This dataset is already included in gerbil_data.zip
 
+### Microposts2015
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:|
+| A2KB     |microposts| CC BY 4.0  |en |
+* Needs to be added to gerbil_data.zip
+
+### Microposts2016
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:|
+| A2KB     |microposts| CC BY 4.0  |en |
+* Needs to be added to gerbil_data.zip
+
+
 ### ACE2004
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
