@@ -124,14 +124,15 @@ gerbil_data/datasets/AQUAINT/Problems
 ### Senseval 2
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| ERec      | ?      | ?     |en  |
-* ???
+| ERec      | ?      | Public Domain      |en  |
+* http://www.hipposmond.com/senseval2/Results/guidelines.htm#rawdata 
+* However, the corpora and corpus samples may be subject to copyright restrictions depending on the source.
 
 ### Senseval 3
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| ERec      | ?      | ?     |en  |
-* ???
+| ERec      | ?      | Public Domain     |en  |
+* http://web.eecs.umich.edu/~mihalcea/senseval/senseval3/
 
 
 ### UMBC
