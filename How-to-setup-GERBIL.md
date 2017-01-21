@@ -17,7 +17,7 @@ The easiest way to get GERBIL is to download it from GitHub.
 
 If you are using linux, you can simply run `start.sh` which will download the data, extract it and starts the system listening on http://localhost:1234/gerbil .
 
-If you are using another operation system or want to download the data to a specific folder you can get the data from https://github.com/AKSW/gerbil/releases/download/V1.2.1/gerbil_data.zip
+If you are using another operation system or want to download the data to a specific folder you can get the data from https://github.com/AKSW/gerbil/releases/download/V1.2.4/gerbil_data.zip
 Please extract the data and configure the system.
 
 ### Configure GERBIL
@@ -38,6 +38,7 @@ This warning shouldn't cause any problems and can be ignored.
 
 Due to licensing restrictions, we are not allowed to upload the following datasets:
 * AIDA/CoNLL
+* Microposts 2013
 * Microposts 2014
 
 Regarding the annotators, it is possible that a key or registration is needed to use them without limitations. Please take a look at this wiki page: https://github.com/AKSW/gerbil/wiki/How-to-get-API-keys
