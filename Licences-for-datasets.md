@@ -58,14 +58,14 @@
 ### ACE2004
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| A2KB         |      | ?      |en  |
+| A2KB         | news     | ?      |en  |
 * https://catalog.ldc.upenn.edu/LDC2005T09   
 * This dataset is already included in gerbil_data.zip
 
 ### AIDA/CoNLL
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| A2KB      |      | CoNLL Licence       |en  |
+| A2KB      | news     | CoNLL Licence       |en  |
 * https://www.mpi-inf.mpg.de/departments/databases-and-information-systems/research/yago-naga/aida/downloads/ 
 * This dataset is not included in gerbil_data.zip. Installation: the implemented adapter for the AIDA/CoNLL dataset expects the following file
 ```
@@ -76,7 +76,7 @@ The adapter is working with the original `AIDA-YAGO2-dataset.tsv` file as well. 
 ### AQUAINT
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| A2KB      |Type      | LDC User Agreement for Non-Members      |en  | 
+| A2KB      | news     | LDC User Agreement for Non-Members      |en  | 
 
 * https://catalog.ldc.upenn.edu/LDC2002T31      
 * Graff, D. 2002. The AQUAINT corpus of English news text. Technical report, Linguistic Data Consortium, Philadelphia, PA, USA.   
@@ -89,14 +89,14 @@ gerbil_data/datasets/AQUAINT/Problems
 ### IITB  
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| A2KB      |      | ?      |en  |
-* http://www.cse.iitb.ac.in/soumen/doc/CSAW/Annot/
+| A2KB      | mixed     | Public Domain      |en  |
+* http://www.cse.iitb.ac.in/~soumen/doc/CSAW/Annot/
 * This dataset is already included in gerbil_data.zip
 
 ### Meij  
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| C2KB      |      | ?      |en  |
+| C2KB      | tweets     | -      |en  |
 * http://edgar.meij.pro/corpus-entity-profiling-microblog-posts-2/
 * This dataset is already included in gerbil_data.zip
 
@@ -117,21 +117,21 @@ gerbil_data/datasets/AQUAINT/Problems
 ### N3-RSS500 
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| A2KB       |      | CC-by-SA-NC 4.0 International License      |en  |
+| A2KB       | RSS-feeds    | CC-by-SA-NC 4.0 International License      |en  |
 * https://github.com/AKSW/n3-collection
 * This dataset is already included in gerbil_data.zip
 
 ### Senseval 2
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| ERec      | ?      | Public Domain      |en  |
+| ERec      | mixed      | Public Domain      |en  |
 * http://www.hipposmond.com/senseval2/Results/guidelines.htm#rawdata 
 * However, the corpora and corpus samples may be subject to copyright restrictions depending on the source.
 
 ### Senseval 3
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| ERec      | ?      | Public Domain     |en  |
+| ERec      | mixed      | Public Domain     |en  |
 * http://web.eecs.umich.edu/~mihalcea/senseval/senseval3/
 
 
@@ -145,6 +145,6 @@ gerbil_data/datasets/AQUAINT/Problems
 ### WSDM
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| C2KB      | microposts     | ?     |en  |
+| C2KB      | microposts     | -     |en  |
 * https://github.com/AKSW/gerbil/issues/46
 * http://edgar.meij.pro/dataset-adding-semantics-microblog-posts/?utm_source=bit.ly&utm_medium=linked&utm_campaign=myblog
