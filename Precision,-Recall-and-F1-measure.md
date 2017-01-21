@@ -11,7 +11,7 @@ Since every dataset contains a lot of single documents, we implemented Micro and
 
 For computing the micro precision all true positives and false positives of all documents are summed up. These sums are used to calculate a single micro precision value.
 
-In contrast a single precision value for every document can be calculated. The macro precision is the average of these single per-document precisions.
+In contrast a single precision value for every document can be calculated. The macro precision is the average of these single per-document precisions. Further on the macro F1-measure is also calculated as the average of the single per-document F1-measures.
 
 We can summarize that micro measures show the performance over the set of all annotations inside the dataset while macro measures show the average performance per document. Thus, in some cases these measures can have values with large differences. Let's assume that a dataset comprises three documents. Two of these documents have exactly 1 annotation that should be found by an annotator while the third document does not have any annotations. Let's assume that the annotator we are evaluating does not work well and that it always returns an empty result. The following table contains the counts for this example (tp = true positive, fp = false positive, fn = false negative, p = precision, r = recall, f1 = F1-score).
 
