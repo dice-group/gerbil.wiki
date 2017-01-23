@@ -1,10 +1,40 @@
-###  KORE 50 (NIF)  
+### ACE2004
 | Task      |Type      | License  |Language     |
-| :-------: |----------|:------------- | :--:| 
-| A2KB |news      |  CC BY 4.0     |en      |
+| :-------: |----------|:------------- | :--:|
+| A2KB         | news     | LDC      |en  |
+* https://catalog.ldc.upenn.edu/LDC2005T09 
+* Available at: https://cogcomp.cs.illinois.edu/page/resource_view/4  
+* This dataset is already included in gerbil_data.zip
 
-* http://www.yovisto.com/labs/ner-benchmarks/
-* J. Hoffart, S. Seufert, D. B. Nguyen, M. Theobald, and G. Weikum, \KORE & Keyphrase Overlap Relatedness for Entity Disambiguation," presented at the Proceedings of the 21set ACM International Conference on Information and Knowledge Management, CIKM 2012, Hawaii, USA, 2012.
+### AIDA/CoNLL
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:|
+| A2KB      | news     | CoNLL Licence       |en  |
+* https://www.mpi-inf.mpg.de/departments/databases-and-information-systems/research/yago-naga/aida/downloads/ 
+* This dataset is not included in gerbil_data.zip. Installation: the implemented adapter for the AIDA/CoNLL dataset expects the following file
+```
+gerbil_data/datasets/aida/AIDA-YAGO2-dataset-update.tsv
+```
+The adapter is working with the original `AIDA-YAGO2-dataset.tsv` file as well. The differences between the original and the updated file seem to be the replacement of YAGO URL paths with IDs. However, our adapter does not use these values.
+ 
+### AQUAINT
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:|
+| A2KB      | news     | LDC User Agreement for Non-Members      |en  | 
+
+* https://catalog.ldc.upenn.edu/LDC2002T31      
+* Graff, D. 2002. The AQUAINT corpus of English news text. Technical report, Linguistic Data Consortium, Philadelphia, PA, USA.   
+* This dataset is not included in gerbil_data.zip. Installation: the implemented adapter for the AQUAINT dataset expects the following folders
+```
+gerbil_data/datasets/AQUAINT/RawTexts
+gerbil_data/datasets/AQUAINT/Problems
+```
+
+### CoNLL2003       
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:|
+| A2KB  |news      | NIST license   |en|  
+* http://www.cnts.ua.ac.be/conll2003/
 * This dataset is already included in gerbil_data.zip
 
 ### DBpedia Spotlight Corpus
@@ -20,12 +50,21 @@
 | A2KB  | microposts      |  ?     |en  |
 * http://www.derczynski.com/sheffield/resources/ipm_nel.tar.gz
 * Needs to be added to gerbil_data.zip
-
-### CoNLL2003       
+ 
+### IITB  
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| A2KB  |news      | NIST license   |en|  
-* http://www.cnts.ua.ac.be/conll2003/
+| A2KB      | mixed     | Public Domain      |en  |
+* http://www.cse.iitb.ac.in/~soumen/doc/CSAW/Annot/
+* This dataset is already included in gerbil_data.zip
+
+###  KORE 50 (NIF)  
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:| 
+| A2KB |news      |  CC BY 4.0     |en      |
+
+* http://www.yovisto.com/labs/ner-benchmarks/
+* J. Hoffart, S. Seufert, D. B. Nguyen, M. Theobald, and G. Weikum, \KORE & Keyphrase Overlap Relatedness for Entity Disambiguation," presented at the Proceedings of the 21set ACM International Conference on Information and Knowledge Management, CIKM 2012, Hawaii, USA, 2012.
 * This dataset is already included in gerbil_data.zip
 
 ### Microposts2013
@@ -54,57 +93,12 @@
 | A2KB     |microposts| CC BY 4.0  |en |
 * Needs to be added to gerbil_data.zip
 
-
-### ACE2004
-| Task      |Type      | License  |Language     |
-| :-------: |----------|:------------- | :--:|
-| A2KB         | news     | ?      |en  |
-* https://catalog.ldc.upenn.edu/LDC2005T09   
-* This dataset is already included in gerbil_data.zip
-
-### AIDA/CoNLL
-| Task      |Type      | License  |Language     |
-| :-------: |----------|:------------- | :--:|
-| A2KB      | news     | CoNLL Licence       |en  |
-* https://www.mpi-inf.mpg.de/departments/databases-and-information-systems/research/yago-naga/aida/downloads/ 
-* This dataset is not included in gerbil_data.zip. Installation: the implemented adapter for the AIDA/CoNLL dataset expects the following file
-```
-gerbil_data/datasets/aida/AIDA-YAGO2-dataset-update.tsv
-```
-The adapter is working with the original `AIDA-YAGO2-dataset.tsv` file as well. The differences between the original and the updated file seem to be the replacement of YAGO URL paths with IDs. However, our adapter does not use these values.
- 
-### AQUAINT
-| Task      |Type      | License  |Language     |
-| :-------: |----------|:------------- | :--:|
-| A2KB      | news     | LDC User Agreement for Non-Members      |en  | 
-
-* https://catalog.ldc.upenn.edu/LDC2002T31      
-* Graff, D. 2002. The AQUAINT corpus of English news text. Technical report, Linguistic Data Consortium, Philadelphia, PA, USA.   
-* This dataset is not included in gerbil_data.zip. Installation: the implemented adapter for the AQUAINT dataset expects the following folders
-```
-gerbil_data/datasets/AQUAINT/RawTexts
-gerbil_data/datasets/AQUAINT/Problems
-```
- 
-### IITB  
-| Task      |Type      | License  |Language     |
-| :-------: |----------|:------------- | :--:|
-| A2KB      | mixed     | Public Domain      |en  |
-* http://www.cse.iitb.ac.in/~soumen/doc/CSAW/Annot/
-* This dataset is already included in gerbil_data.zip
-
-### Meij  
-| Task      |Type      | License  |Language     |
-| :-------: |----------|:------------- | :--:|
-| C2KB      | tweets     | -      |en  |
-* http://edgar.meij.pro/corpus-entity-profiling-microblog-posts-2/
-* This dataset is already included in gerbil_data.zip
-
 ### MSNBC 
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| A2KB     |news      | ?      |en  |
+| A2KB     |news      | -      |en  |
 * http://cogcomp.cs.illinois.edu/page/resource_view/4
+* http://research.microsoft.com/en-us/um/people/silviu/WebAssistant/TestData/ 
 * This dataset is already included in gerbil_data.zip
 
 ### N3-Reuters128 
