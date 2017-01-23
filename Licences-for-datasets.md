@@ -132,7 +132,7 @@ gerbil_data/datasets/AQUAINT/Problems
 ### UMBC
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| ETyping      | news      | ?     |en  |
+| ETyping      | news      | BSD 2     |en  |
 * http://cs.jhu.edu/~mdredze/datasets/twitter_ner.zip
 
 
