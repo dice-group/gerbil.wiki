@@ -47,7 +47,7 @@ gerbil_data/datasets/AQUAINT/Problems
 ### Derczynski
 | Task      |Type      | License  |Language     |        
 | :-------: |----------|:------------- | :--:| 
-| A2KB  | microposts      |  ?     |en  |
+| A2KB  | microposts      |  CC BY 4.0     |en  |
 * http://www.derczynski.com/sheffield/resources/ipm_nel.tar.gz
 * Needs to be added to gerbil_data.zip
  
