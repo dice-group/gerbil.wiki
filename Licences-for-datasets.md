@@ -70,7 +70,7 @@ gerbil_data/datasets/AQUAINT/Problems
 ### Microposts2013
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| ETyping     |microposts| CC BY-NC-SA 3.0  |en |
+| RT2KB     |microposts| CC BY-NC-SA 3.0  |en |
 * http://oak.dcs.shef.ac.uk/msm2013/ie_challenge/MSM2013-CEChallengeFinal.zip
 * Needs to be added to gerbil_data.zip
 
@@ -132,7 +132,7 @@ gerbil_data/datasets/AQUAINT/Problems
 ### UMBC
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
-| ETyping      | news      | BSD 2     |en  |
+| RT2KB      | news      | BSD 2     |en  |
 * http://cs.jhu.edu/~mdredze/datasets/twitter_ner.zip
 
 
