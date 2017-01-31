@@ -115,6 +115,13 @@ gerbil_data/datasets/AQUAINT/Problems
 * https://github.com/AKSW/n3-collection
 * This dataset is already included in gerbil_data.zip
 
+### Ritter
+| Task      |Type      | License  |Language     |
+| :-------: |----------|:------------- | :--:|
+| RT2KB      | news      | GNU v3    |en  |
+* https://github.com/aritter/twitter_nlp/blob/master/data/annotated/ner.txt
+* This dataset needs to be included into gerbil_data.zip
+
 ### Senseval 2
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
