@@ -72,26 +72,53 @@ gerbil_data/datasets/AQUAINT/Problems
 | :-------: |----------|:------------- | :--:|
 | RT2KB     |microposts| CC BY-NC-SA 3.0  |en |
 * http://oak.dcs.shef.ac.uk/msm2013/ie_challenge/MSM2013-CEChallengeFinal.zip
-* Needs to be added to gerbil_data.zip
+* This dataset is not included in gerbil_data.zip. Installation: the implemented adapter expects the following files
+```
+gerbil_data/datasets/microposts2013/goldStandard.tsv
+gerbil_data/datasets/microposts2013/testSet.tsv
+gerbil_data/datasets/microposts2013/TweetsTrainingSetCH.tsv
+```
 
 ### Microposts2014
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
 | A2KB      |microposts| Twitter license  |en |
 * http://www.scc.lancs.ac.uk/microposts2014/challenge/dataset/microposts2014-neel_challenge_gs.zip
-* This dataset is already included in gerbil_data.zip
+* This dataset is not included in gerbil_data.zip. Installation: the implemented adapter expects the following files
+```
+gerbil_data/datasets/microposts2014/Microposts2014-NEEL_challenge_TweetsTestSet.csv
+gerbil_data/datasets/microposts2014/Microposts2014-NEEL_challenge_TweetsTrainingSet.csv
+```
 
 ### Microposts2015
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
 | A2KB     |microposts| CC BY 4.0  |en |
 * Needs to be added to gerbil_data.zip
+* This dataset is not included in gerbil_data.zip. Installation: the implemented adapter expects the following files
+```
+gerbil_data/datasets/microposts2015/dev/NEEL2015-dev-gold_v3.tsv
+gerbil_data/datasets/microposts2015/dev/NEEL2015-dev-tweets.tsv
+gerbil_data/datasets/microposts2015/test/NEEL2015-test-gold_v2.tsv
+gerbil_data/datasets/microposts2015/test/NEEL2015-test-tweets.tsv
+gerbil_data/datasets/microposts2015/training/NEEL2015-training-gold_v4.ts
+gerbil_data/datasets/microposts2015/training/NEEL2015-training-tweets_v2.tsv
+```
 
 ### Microposts2016
 | Task      |Type      | License  |Language     |
 | :-------: |----------|:------------- | :--:|
 | A2KB     |microposts| CC BY 4.0  |en |
 * Needs to be added to gerbil_data.zip
+* This dataset is not included in gerbil_data.zip. Installation: the implemented adapter expects the following files
+```
+gerbil_data/datasets/microposts2016/Dev Set/NEEL2016-dev.tsv
+gerbil_data/datasets/microposts2016/Dev Set/NEEL2016-dev_neel.gs
+gerbil_data/datasets/microposts2016/Test Set/NEEL2016-test.tsv
+gerbil_data/datasets/microposts2016/Test Set/NEEL2016-test_neel.gs
+gerbil_data/datasets/microposts2016/Training Set/NEEL2016-training.tsv
+gerbil_data/datasets/microposts2016/Training Set/NEEL2016-training_neel.gs
+```
 
 ### MSNBC 
 | Task      |Type      | License  |Language     |
