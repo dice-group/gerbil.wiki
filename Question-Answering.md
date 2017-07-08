@@ -35,7 +35,7 @@ If the expected answer set of a question does not contain resources the set of a
 
 ## Web service interface
 
-A QA system that can not be found in the list of available systems can still be benchmarked if it implements the following web service interface. The interface is basically build upon the definition of the QALD Json format.
+A QA system that can not be found in the list of available systems can still be benchmarked if it implements the following web service interface. The interface is basically build upon the definition of the QALD Json format. Note, the answers value follows the W3C recommendation https://www.w3.org/TR/sparql11-results-json/ .
 
 Every question is sent as a POST request containing the parameter `query` and its value as UTF-8 endoded String.
 ```
