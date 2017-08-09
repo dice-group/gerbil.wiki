@@ -126,6 +126,7 @@ gerbil_data/datasets/microposts2016/Training Set/NEEL2016-training_neel.gs
 | A2KB     |news      | -      |en  |
 * http://cogcomp.cs.illinois.edu/page/resource_view/4
 * http://research.microsoft.com/en-us/um/people/silviu/WebAssistant/TestData/ 
+* S. Cucerzan. Large-scale named entity disambiguation based on wikipedia data. In Proc. EMNLP and CNLL, 708–716, 2007.
 * This dataset is already included in gerbil_data.zip
 
 ### N3-Reuters128 
