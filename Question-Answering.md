@@ -25,9 +25,11 @@ If they contain variables, the positions of the variables have to be the same bu
 If they contain a literal, the value of the literal has to be the same.
 * **Answer Type (AT):**
 The identification of the answer type is an important part of a QA system.
-We distinguish 4 different answer types extracted from the QALD benchmarking campaign, i.e., date, number, string and list of resources.
-For every question a single answer type is expected for which the F-measure is calculated.
-Note that this sub experiment can only generate meaningful results if the extended QALD JSON schema is used.
+We distinguish 5 different answer types extracted from the QALD-6 benchmarking campaign, i.e., date, number, string, boolean and resource, where resource can be a single URI or a set of URIs.
+A single answer type is expected for each question. 
+This is the type for which the F-measure is calculated.
+Note that this sub-experiment can only generate meaningful results if the eQALD-JSON is used.
+For the case of our running example, we expect resource as answer type.
 * **Answer Item Type to Knowledge Base (AIT2KB):**
 The answer item types are the `rdf:type` information of the returned resources.
 Precision, recall and F-measure are calculated based on the set of expected types.
@@ -35,167 +37,88 @@ If the expected answer set of a question does not contain resources the set of a
 
 ## Web service interface
 
+**A template Java Service can be found here https://github.com/dice-group/GerbilQA-Benchmarking-Template**
+
 A QA system that can not be found in the list of available systems can still be benchmarked if it implements the following web service interface. The interface is basically build upon the definition of the QALD Json format. Note, the answers value follows the W3C recommendation https://www.w3.org/TR/sparql11-results-json/ .
 
 Every question is sent as a POST request containing the parameters `query` with its value as UTF-8 endoded String and `lang` to provide the language of the question as an [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) language code.
 ```
-query=Which German cities have more than 250000 inhabitants?&lang=en
+query=What is the capital of Germany?&lang=en
 ```
 
-The system expects a response with the following format.
+The system expects a JSON based response using the QALD format.
+```JSON
+{
+	"questions": [{
+		"id": "1",
+		"question": [{
+			"language": "en",
+			"string": "Which German cities have more than 250000 inhabitants?"
+		}],
+		"query": {
+			"sparql": "SELECT DISTINCT ?uri WHERE { { ?uri <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://dbpedia.org/ontology/City> . } UNION { ?uri <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://dbpedia.org/ontology/Town> . }  ?uri <http://dbpedia.org/ontology/country> <http://dbpedia.org/resource/Germany> .  ?uri <http://dbpedia.org/ontology/populationTotal> ?population .  FILTER ( ?population > 250000 ) } "
+		},
+		"answers": [{
+			"head": {
+				"vars": [
+					"uri"
+				]
+			},
+			"results": {
+				"bindings": [{
+					"uri": {
+						"type": "uri",
+						"value": "http://dbpedia.org/resource/Bonn"
+					}
+				}]
+			}
+		}]
+	}]
+}
+```
+
+We also support the eQALD JSON format (see http://www.semantic-web-journal.net/content/benchmarking-question-answering-systems):
+
 ```
 {
-  "questions": [
-     {
-      "id": "101",
-      "answertype": "resource",
-      "question": [
-        {
-          "language": "en",
-          "string": "Which German cities have more than 250000 inhabitants?",
-        }
-      ],
-      "query": {
-        "sparql": "SELECT DISTINCT ?uri WHERE { { ?uri <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://dbpedia.org/ontology/City> . } UNION { ?uri <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://dbpedia.org/ontology/Town> . }  ?uri <http://dbpedia.org/ontology/country> <http://dbpedia.org/resource/Germany> .  ?uri <http://dbpedia.org/ontology/populationTotal> ?population .  FILTER ( ?population > 250000 ) } "
-      },
-      "answers": [
-        {
-          "head": {
-            "vars": [
-              "uri"
-            ]
-          },
-          "results": {
-            "bindings": [
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Bonn"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Gelsenkirchen"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Mannheim"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Braunschweig"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Bielefeld"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Bochum"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Wuppertal"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Dortmund"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Essen"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Nuremberg"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Dresden"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Hanover"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Cologne"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Frankfurt"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Hamburg"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Munich"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Aachen"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Augsburg"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Wiesbaden"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Karlsruhe"
-                }
-              },
-              {
-                "uri": {
-                  "type": "uri",
-                  "value": "http://dbpedia.org/resource/Bremen"
-                }
-              }
-            ]
-          }
-        }
-      ]
-    }]}
+	"dataset": {
+		"id": "the dataset id",
+		"metadata": "some metadata..."
+	},
+	"questions": [{
+		"id": "the question id",
+		"metadata": {
+			"answertype": "Date|Number|String|ListOfResource ",
+			"hybrid": "TRUE|FALSE",
+			"aggregation": "TRUE|FALSE",
+			"answeritemtype": [
+				"e.g., dbo:Person"
+			]
+		},
+		"question": [{
+			"language": "e.g. en or de",
+			"string": "The question in that particular language...",
+			"keywords": "question as keywords",
+			"annotations": [{
+				"char_begin": "5...",
+				"char_end": "11...",
+				"URI": "e.g. dbr:Berlin...",
+				"type": "CLASS|PROPERTY|ENTITY"
+			}]
+		}],
+		"query": {
+			"SPARQL": "Question as SPARQL",
+			"schemaless ": "Schema-less SPARQL"
+		},
+		"answers": {
+			"bindings": [{
+				"result": {
+					"type": "...",
+					"value": "..."
+				}
+			}],
+			"confidence": "e.g. 0.9..."
+		}
+	}]
+}
 ```
