@@ -122,3 +122,5 @@ We also support the eQALD JSON format (see http://www.semantic-web-journal.net/c
 	}]
 }
 ```
+
+We accept but highly discourage the use of the old QALD XML format, see QALD 4 and earlier https://github.com/ag-sc/QALD/tree/master/4/data .
