@@ -2,7 +2,7 @@ GERBIL now supports Questions Answering (QA)!
 
 # Experiment Types
 
-* **Question Answering:** The first experiment is the tradition experiment as described by evaluation campaigns like OKBQA and QALD. It aims to measure the capability of a system to answer questions correctly. %The answers of a systems which can be single dates, numbers, strings or lists of resources from a KB and match it against the gold standard answer from a dataset.
+* **Question Answering:** The first experiment is the tradition experiment as described by evaluation campaigns like OKBQA and QALD. It aims to measure the capability of a system to answer questions correctly. 
 A system's answer and the corresponding gold standard answer are regarded as set of URIs and literals and the traditional precision, recall and F-measure used for evaluation.  
 
 ## Sub-Experiments
