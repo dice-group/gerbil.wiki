@@ -177,12 +177,6 @@ gerbil_data/datasets/microposts2016/Training Set/NEEL2016-training_neel.gs
 |   A2KB    |   microposts (Twitter)   |  CC-BY(?)    |en  |
 * Habib, M. B. and van Keulen, M. (2012). Unsupervised improvement of named entity extraction in short informal context using disambiguation clues. In Proceedings of the Workshop on Semantic Web and Information Extraction (SWAIE 2012), pages 1–10.
 
-#### Microposts 2014 Collection Train 
-| Task      |Type      | License  |Language     |
-| :-------: |----------|:------------- | :--:|
-|   A2KB    | microposts (Twitter)     |   CC-BY(?)  |en  |
-* A. E. Cano Basave, G. Rizzo, A. Varga, M. Rowe, M. Stankovic, and A.-S. Dadzie (2014). Making Sense of Microposts (#Microposts2014) Named Entity Extraction & Linking Challenge. In Proceedings of #Microposts2014, pages 54–60, 2014.
-
 
 ### UMBC
 | Task      |Type      | License  |Language     |
