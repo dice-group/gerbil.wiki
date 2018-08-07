@@ -1,7 +1,5 @@
 ### Implemented Experiment types
 
-![](https://hobbitdata.informatik.uni-leipzig.de/homes/mroeder/gerbil/gerbil-hierarchy.png)
-
 | Type | Sub task | Description |
 |:-----|:---------|:------------|
 |A2KB |C2KB, D2KB, ERec |For a given plain text, the annotator should find named entities and link them to a knowledge base (KB). Note that it is recommended to generate an artificial URI for entities that can not be found inside the KB. |
@@ -15,6 +13,10 @@
 |OKE2018Task4 | A2KB, RE | The annotator gets a text and shall recognize entities inside and the relationship between them. |
 |RE| --- | The annotator gets a text and several already linked entities and shall recognize their relationship inside the text. |
 |RT2KB| ERec, ETyping | The annotator gets a text and shall recognize entities inside and their types |
+
+| ![gerbil-hierarchy.png](https://hobbitdata.informatik.uni-leipzig.de/homes/mroeder/gerbil/gerbil-hierarchy.png) | 
+|:--:| 
+| *Hierarchical representation of implemented Experiment types in Gerbil* |
 
 ### Removed experiment types
 
