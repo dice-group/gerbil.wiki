@@ -14,6 +14,12 @@
 |RE| --- | The annotator gets a text and several already linked entities and shall recognize their relationship inside the text. |
 |RT2KB| ERec, ETyping | The annotator gets a text and shall recognize entities inside and their types |
 
+### Relations between experiment types
+
+GERBIL supports complex experiment types which can be separated into smaller sub types. This leads to a hierarchy of the types since a system that can solve a complex type covers the easier task as well. For example, if a system can solve an A2KB task, it is also able to recognise (ERec) and link (D2KB) entities - even if these two tasks are not explicitly implemented as separated steps.
+
+The following picture shows the different experiment types. A system covering a "higher" experiment type is also able to solve all lower types. The same holds for datasets.
+
 | ![gerbil-hierarchy.png](https://hobbitdata.informatik.uni-leipzig.de/homes/mroeder/gerbil/gerbil-hierarchy.png) | 
 |:--:| 
 | *Hierarchical representation of implemented Experiment types in Gerbil* |
