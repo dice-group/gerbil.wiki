@@ -7,10 +7,10 @@
 |D2KB | --- |The annotator gets a text with already marked named entities and should link them to a KB. Note that it is recommended to generate an artificial URI for entities that can not be found inside the KB. |
 |ERec | --- |The annotator gets a plain text and should find all entities. Note that a linking to a KB is not needed. |
 |ETyping | --- |The annotator gets a text with already marked named entities and should assign types of a KB to these entities. |
-|KE| [OKETask1](https://github.com/anuzzolese/oke-challenge#task-1), OKE2018Task4 | The Annotator gets a text and shall recognize entities inside and their types along with their relations. |
+|KE| [OKETask1](https://github.com/anuzzolese/oke-challenge#task-1), [OKE2018Task4](https://project-hobbit.eu/challenges/oke2018-challenge-eswc-2018/tasks/#task4)| The Annotator gets a text and shall recognize entities inside and their types along with their relations. |
 |[OKETask1](https://github.com/anuzzolese/oke-challenge#task-1) | ERec, D2KB, ETyping | Task 1 of the OKE Challenge 2015. For a given plain text, the annotator should find named entities, assign a type to them and link them to a KB. Note that it is recommended to generate an artificial URI for entities that can not be found inside the KB. Note that the measured Precision, Recall and F1-measure are the averages of the measured achieved by the sub tasks. |
 |[OKETask2](https://github.com/anuzzolese/oke-challenge#task-2) | --- | Task 2 of the OKE Challenge 2015. The annotator gets a text in which a single named entity has already been annotated. The annotator should find the type description of this entity and mark its position inside the text. Additionally, this type should be generalized to one of the DOLCE+DnS Ultra Lite classes. |
-|OKE2018Task4 | A2KB, RE | The annotator gets a text and shall recognize entities inside and the relationship between them. |
+|[OKE2018Task4](https://project-hobbit.eu/challenges/oke2018-challenge-eswc-2018/tasks/#task4) | A2KB, RE | The annotator gets a text and shall recognize entities inside and the relationship between them. |
 |RE| --- | The annotator gets a text and several already linked entities and shall recognize their relationship inside the text. |
 |RT2KB| ERec, ETyping | The annotator gets a text and shall recognize entities inside and their types |
 
