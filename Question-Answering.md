@@ -110,7 +110,7 @@ We also support the eQALD JSON format (see http://www.semantic-web-journal.net/c
 			"SPARQL": "Question as SPARQL",
 			"schemaless ": "Schema-less SPARQL"
 		},
-		"answers": {
+		"answers": [{
 			"bindings": [{
 				"result": {
 					"type": "...",
@@ -118,7 +118,7 @@ We also support the eQALD JSON format (see http://www.semantic-web-journal.net/c
 				}
 			}],
 			"confidence": "e.g. 0.9..."
-		}
+		}]
 	}]
 }
 ```
