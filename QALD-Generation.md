@@ -16,6 +16,13 @@ java -cp gerbil.war org.aksw.gerbil.utils.QaldGen <params of Qald Gen Project>
 <params of Qald Gen Project> can be found at https://github.com/dice-group/qald-generator. Instead of an RDF file it provides a QALD JSON file directly. 
 The value of the  parameter `-o` will name the JSON file. 
 
+For example: 
+```
+java -cp gerbil.war org.aksw.gerbil.utils.QaldGen   -m feasible   -n 10  -e http://localhost:8890/sparql   -q personalized-query.txt   -o feasible-10qa-benchmark.json
+```
+will generate 10 queries using the FEASIBLE Format using a local triple store instance hosting the QALD dataset of 5000 questions. (The benchmarks are generated from these questions.) and saving them in the feasible-10qa-benchmark.json file
+
+
 ## 2. Execute the generate file
 
 Either use the online version of gerbil at [GERBIL QA](http://gerbil-qa.aksw.org/gerbil/config) or use your local instance (see Wiki for how to execute your own Gerbil QA instance) 
