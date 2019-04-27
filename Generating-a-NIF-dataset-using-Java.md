@@ -4,7 +4,7 @@ Throughout this article, we want to use the following text as a small example.
 ```
 Japan (Japanese: 日本 Nippon or Nihon) is a stratovolcanic archipelago of 6,852 islands.
 ```
-Inside this text, we would like to mark `Japan` and `stratovolcanic archipelago` as named entities. Furthermore, we would like to express, that Japan is a country and a stratovolcanic archipelago and that a stratovolcanic archipelago is a special type of archipelago. Additionally, we would like to add the topic (or tag) "Geography", since it contains geographical information.
+Inside this text, we would like to mark `Japan` and `stratovolcanic archipelago` as named entities. Furthermore, we would like to express that Japan is a country and a stratovolcanic archipelago and that a stratovolcanic archipelago is a special type of archipelago. Additionally, we would like to add the topic (or tag) "Geography", since it contains geographical information.
 
 The implementation of the example can be found [here](https://github.com/AKSW/gerbil/blob/gerbil.nif.transfer/src/test/java/org/aksw/gerbil/CorpusGenerationExample.java).
 
