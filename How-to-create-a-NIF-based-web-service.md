@@ -1,4 +1,4 @@
-To benchmark an annotator using GERBIL we recommend to implement your annotator as NIF-based web service.
+To benchmark an annotator using GERBIL we recommend to implement your annotator as [NIF](https://github.com/dice-group/gerbil/wiki/NIF)-based web service.
 
 ### Communication
 
