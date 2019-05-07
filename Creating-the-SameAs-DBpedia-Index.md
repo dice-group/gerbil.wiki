@@ -3,10 +3,10 @@ The index is much faster in finding sameAs relations than the usual HTTP retriev
 
 To create and use the index follow these steps: 
 
-1. execute index.sh to create the index (may take a while) 
-2. Change your gerbil.properties accordingly 
+1. execute [index.sh](https://github.com/dice-group/gerbil/blob/master/index.sh) to create the index (may take a while) 
+2. Change your [gerbil.properties](https://github.com/dice-group/gerbil/blob/master/src/main/properties/gerbil.properties) accordingly 
 
-If not already stated in the gerbil.properties file add these lines:
+If not already stated in the [gerbil.properties](https://github.com/dice-group/gerbil/blob/master/src/main/properties/gerbil.properties) file add these lines:
 ```properties
 org.aksw.gerbil.semantic.sameas.impl.index.IndexBasedSameAsRetriever.domain=dbpedia.org
 org.aksw.gerbil.semantic.sameas.impl.index.IndexBasedSameAsRetriever.folder=${org.aksw.gerbil.DataPath}/indexes/dbpedia
