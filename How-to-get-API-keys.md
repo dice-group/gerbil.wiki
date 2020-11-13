@@ -22,7 +22,7 @@ org.aksw.gerbil.annotators.Babelfy.key=YOUR_KEY
 ```
 
 ### TagMe
-Since June 2016, TagMe is hosted by the D4Science Infrastructure. To obtain access you need to create a D4Science account (or use an existing account) and get a Service Authorization Token as described [here](https://tagme.d4science.org/tagme/tagme_help.html).
+Since June 2016, TagMe is hosted by the D4Science Infrastructure. To obtain access you need to create a D4Science account (or use an existing account) and get a Service Authorization Token as described [here](https://sobigdata.d4science.org/web/tagme/tagme-help).
 
 To use the key, add the following to the `gerbil_key.properties` locate in `src/main/properties/`
 
