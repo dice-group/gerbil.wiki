@@ -12,6 +12,17 @@ The core of this approach lies in the use of random walks and a densest subgraph
 #### DBpedia Spotlight
 One of the first semantic approaches was published in 2011, this framework combines NER and NED approach based upon DBpedia. Based on a vector-space representation of entities and using the cosine similarity, this approach has a public (NIF-based) webservice as well as its online available evaluation dataset.
 
+If you want to use another Spotlight instance (e.g. another language)
+Run gerbil locally and add the following to your `src/main/properties/annotator.properties`
+
+```properties
+### DBpedia Spotlight YOUR_LANGUAGE_TAG
+org.aksw.gerbil.annotators.definition.spotlight.name=DBpedia Spotlight YOUR_LANGUAGE_TAGorg.aksw.gerbil.annotators.definition.spotlight.experimentType=OKE_Task1
+org.aksw.gerbil.annotators.definition.spotlight.cacheable=true
+org.aksw.gerbil.annotators.definition.spotlight.class=org.aksw.gerbil.annotator.impl.spotlight.SpotlightAnnotator
+org.aksw.gerbil.annotator.impl.spotlight.SpotlightAnnotator.ServieURL=YOUR_SPOTLIGHT_API_BASE_URL
+```
+
 #### Dexter
 This approach is an open-source implementation of an entity disambiguation framework. The system was implemented in order to simplify the implementation of an entity linking approach and allows to replace single parts of the process. The authors implemented several state-of-the-art disambiguation methods. Results in this paper are obtained using an implementation of the original TagMe disambiguation function. Moreover, Ceccarelli et al. provide the source code as well as a webservice.
 
