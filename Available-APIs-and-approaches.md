@@ -17,7 +17,8 @@ Run gerbil locally and add the following to your `src/main/properties/annotator.
 
 ```properties
 ### DBpedia Spotlight YOUR_LANGUAGE_TAG
-org.aksw.gerbil.annotators.definition.spotlight.name=DBpedia Spotlight YOUR_LANGUAGE_TAGorg.aksw.gerbil.annotators.definition.spotlight.experimentType=OKE_Task1
+org.aksw.gerbil.annotators.definition.spotlight.name=DBpedia Spotlight YOUR_LANGUAGE_TAG
+org.aksw.gerbil.annotators.definition.spotlight.experimentType=OKE_Task1
 org.aksw.gerbil.annotators.definition.spotlight.cacheable=true
 org.aksw.gerbil.annotators.definition.spotlight.class=org.aksw.gerbil.annotator.impl.spotlight.SpotlightAnnotator
 org.aksw.gerbil.annotator.impl.spotlight.SpotlightAnnotator.ServieURL=YOUR_SPOTLIGHT_API_BASE_URL
