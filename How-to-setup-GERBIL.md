@@ -1,5 +1,9 @@
 This page describes the needed steps to setup a local GERBIL system. Note that you don't have to do this if you want to test an annotator or a dataset since this can be done using our online system.
 
+* [Downloading and running the system](#downloading-and-running-the-system)
+* [Restrictions](#restrictions)
+* [With Docker](#with-docker)
+
 ## Downloading and running the system
 
 ### Prerequesites
@@ -42,3 +46,22 @@ Due to licensing restrictions, we are not allowed to upload the following datase
 * Microposts 2014
 
 Regarding the annotators, it is possible that a key or registration is needed to use them without limitations. Please take a look at this wiki page: https://github.com/AKSW/gerbil/wiki/How-to-get-API-keys
+
+## With Docker
+
+We provide a Docker image (`dicegroup/gerbil`) and a Docker compose file to run GERBIL easily. The compose file can be easily run by checking out the git project and executing the following:
+```
+docker-compose up
+```
+
+The following directories might be interesting for mounting them to a local directory
+
+| Directory | Description |
+|---|---|
+| `/usr/local/tomcat/gerbil_properties` | The directory contains all properties files used to configure GEBRIL. |
+| `/usr/local/tomcat/database` | The directory contains GERBIL's database. It should be mounted to persist experiment results. |
+| `/usr/local/tomcat/cache` | The directory contains caches. Mounting it can speed up future experiments. |
+| `/usr/local/tomcat/datasets` | The directory containing datasets. |
+| `/usr/local/tomcat/indexes` | The GERBIL image comes without the two indexes that the `start.sh` script would download. These indexes can be downloaded to a local directory (using `scripts/download_indexes.sh`) and mounted into the container using this directory. |
+
+The Docker container will copy properties files and the datasets, which come with the `gerbil_data.zip` file into the `gerbil_properties` and `datasets` directories if they are not already in these directories. This behavior can be deactivated by setting the environmental variables `GERBIL_COPY_DIRS` and/or `GERBIL_COPY_PROPS` to false.
