@@ -30,13 +30,6 @@ gerbil_data/datasets/AQUAINT/RawTexts
 gerbil_data/datasets/AQUAINT/Problems
 ```
 
-### CoNLL2003       
-| Task      |Type      | License  |Language     |
-| :-------: |----------|:------------- | :--:|
-| A2KB  |news      | NIST license   |en|  
-* http://www.cnts.ua.ac.be/conll2003/
-* This dataset is already included in gerbil_data.zip
-
 ### DBpedia Spotlight Corpus
 | Task      |Type      | License  |Language     |        
 | :-------: |----------|:------------- | :--:| 
