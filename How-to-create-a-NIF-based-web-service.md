@@ -32,3 +32,9 @@ The important part of this example is the [`SpotlightResource.java`](https://git
         return nifDocument;
 ```
 Note that this example uses our [`gerbil.nif.transfer`](https://github.com/AKSW/gerbil/releases/tag/gerbil.nif.transfer-v1.2.0) library. The `Markings` like named entities that can be added to the document can be found [here](https://github.com/AKSW/gerbil/wiki/Document-Markings-in-gerbil.nif.transfer).
+
+### In Python
+
+If your annotator is written in Python, consider using the [pynif](https://github.com/wetneb/pynif) library, which will help you to parse queries and produce the expected output. Various applications which rely on this library can serve as examples to implement this interface:
+* https://github.com/samprintz/type-filtered-entity-linker/blob/dd1925f81cbd46b3bf1335b3c66328bbcb561d55/gerbil.py
+* https://github.com/wetneb/opentapioca/blob/ec94a3ffb00d1c089bf4ea6fba7b73af44e8aea8/app.py#L83-L100
